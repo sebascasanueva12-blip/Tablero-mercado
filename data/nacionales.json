@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-11-30T23:33:37.736504+00:00",
+  "actualizado": "2026-12-02T00:11:31.340409+00:00",
   "emisoras": [
     {
       "ticker": "RLHA.MX",
-      "fecha": "2026-11-27",
+      "fecha": "2026-11-30",
       "precio": 15.46,
       "variacion_pct": 0.0,
       "volumen": 0.0,
@@ -18,12 +18,12 @@
     },
     {
       "ticker": "FIHO12.MX",
-      "fecha": "2026-11-30",
-      "precio": 7.4,
-      "variacion_pct": -0.8043,
-      "volumen": 92779.0,
-      "volumen_relativo_30d": 1.7904,
-      "cap_mercado": 5840037858.2634,
+      "fecha": "2026-12-01",
+      "precio": 7.46,
+      "variacion_pct": 0.8108,
+      "volumen": 104259.0,
+      "volumen_relativo_30d": 1.9871,
+      "cap_mercado": 5887389470.8054,
       "trimestre": {
         "periodo": "2025-06-30",
         "ingresos": 1370088000.0,
@@ -33,11 +33,11 @@
     },
     {
       "ticker": "HOTEL.MX",
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-01",
       "precio": 5.0,
-      "variacion_pct": -1.9608,
-      "volumen": 21782.0,
-      "volumen_relativo_30d": 1.3626,
+      "variacion_pct": 0.0,
+      "volumen": 5794.0,
+      "volumen_relativo_30d": 0.3584,
       "cap_mercado": 3563903935.0,
       "trimestre": {
         "periodo": "2026-03-31",
@@ -48,12 +48,12 @@
     },
     {
       "ticker": "FINN13.MX",
-      "fecha": "2026-11-30",
-      "precio": 4.77,
-      "variacion_pct": 0.0,
-      "volumen": 3683.0,
-      "volumen_relativo_30d": 0.0664,
-      "cap_mercado": 3459727651.0758,
+      "fecha": "2026-12-01",
+      "precio": 4.7,
+      "variacion_pct": -1.4675,
+      "volumen": 17263.0,
+      "volumen_relativo_30d": 0.3103,
+      "cap_mercado": 3408955841.7581,
       "trimestre": {
         "periodo": "2026-09-30",
         "ingresos": 674333000.0,
@@ -63,12 +63,12 @@
     },
     {
       "ticker": "HCITY.MX",
-      "fecha": "2026-11-30",
-      "precio": 6.08,
-      "variacion_pct": -0.3279,
-      "volumen": 1281.0,
-      "volumen_relativo_30d": 0.0074,
-      "cap_mercado": 2506949721.5019,
+      "fecha": "2026-12-01",
+      "precio": 6.0,
+      "variacion_pct": -1.3158,
+      "volumen": 129547.0,
+      "volumen_relativo_30d": 0.732,
+      "cap_mercado": 2473963572.0,
       "trimestre": null
     },
     {
@@ -76,9 +76,9 @@
       "fecha": "2026-11-30",
       "precio": 18.38,
       "variacion_pct": 0.0,
-      "volumen": 1220.0,
-      "volumen_relativo_30d": 2.6987,
-      "cap_mercado": 1201948318.6789,
+      "volumen": 1200.0,
+      "volumen_relativo_30d": 2.6584,
+      "cap_mercado": 1201948373.56,
       "trimestre": {
         "periodo": "2026-06-30",
         "ingresos": 698718000.0,
@@ -88,7 +88,7 @@
     },
     {
       "ticker": "POSADASA.MX",
-      "fecha": "2026-11-27",
+      "fecha": "2026-11-30",
       "precio": 26.0,
       "variacion_pct": 0.0,
       "volumen": 0.0,

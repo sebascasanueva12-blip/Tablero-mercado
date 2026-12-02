@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T23:33:37.736504+00:00",
+  "actualizado": "2026-12-02T00:11:31.340409+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -9,6 +9,18 @@
     "FIHO12.MX": [],
     "RLHA.MX": [],
     "MAR": [
+      {
+        "titulo": "Ken Fisher and 9 Other Big Funds Bought Hilton Worldwide Last Quarter, While 5 Sold. Who’s Right?",
+        "fuente": "TIKR",
+        "fecha": "2026-12-01T15:52:55Z",
+        "url": "https://www.tikr.com/blog/ken-fisher-and-9-other-big-funds-bought-hilton-worldwide-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261201-48j6cq9j"
+      },
+      {
+        "titulo": "Marriott and SAMHI Hotels partner for Outdoor Collection’s APAC debut",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-01T08:41:07Z",
+        "url": "https://www.hotelmanagement-network.com/news/marriott-samhi-hotels-apac-outdoor-collection/"
+      },
       {
         "titulo": "Two points-booking mistakes I made with EVA Air and World of Hyatt — and the lesson",
         "fuente": "Yahoo Personal Finance",
@@ -26,18 +38,6 @@
         "fuente": "TIKR",
         "fecha": "2026-11-22T16:05:31Z",
         "url": "https://www.tikr.com/blog/a-1-6-billion-fund-just-bought-these-3-stocks?ref=yahoofinance&tlnk=yf-261122-3wx5vxcw"
-      },
-      {
-        "titulo": "Is Marriott Stock Worth 41x Earnings Next To Booking?",
-        "fuente": "Trefis",
-        "fecha": "2026-11-21T06:32:47Z",
-        "url": "https://www.trefis.com/stock/mar/articles/627178/is-marriott-stock-worth-41x-earnings-next-to-booking/2026-11-20"
-      },
-      {
-        "titulo": "Lodging Lowdown: Accor increases stake in Ennismore, Under Canvas adds luxury cabins at Ulum Moab in Utah",
-        "fuente": "Hotel Dive",
-        "fecha": "2026-11-20T14:28:10Z",
-        "url": "https://www.hoteldive.com/news/accor-increases-stake-in-ennismore-under-canvas-adds-cabins-ulum-moab/875308/"
       }
     ],
     "HLT": [
@@ -74,6 +74,12 @@
     ],
     "H": [
       {
+        "titulo": "Marriott Vacations Surges 89% YTD: Is the Rally Still Worth Chasing?",
+        "fuente": "Zacks",
+        "fecha": "2026-12-01T12:53:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-vacations-surges-89-ytd-125300854.html"
+      },
+      {
         "titulo": "Hyatt signs agreement with SIDG to develop hotel at Gold Coast",
         "fuente": "Hotel Management Network",
         "fecha": "2026-11-26T14:25:44Z",
@@ -96,12 +102,6 @@
         "fuente": "Trefis",
         "fecha": "2026-11-21T06:32:47Z",
         "url": "https://www.trefis.com/stock/mar/articles/627178/is-marriott-stock-worth-41x-earnings-next-to-booking/2026-11-20"
-      },
-      {
-        "titulo": "PepsiCo (PEP) Lands Hyatt Deal On A Fair Value Debate",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-11-20T20:14:01Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-lands-hyatt-deal-201401098.html"
       }
     ],
     "IHG": [
@@ -138,6 +138,12 @@
     ],
     "AC.PA": [
       {
+        "titulo": "Accor and Adani Realty sign management deal for four Indian hotels",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-01T09:36:32Z",
+        "url": "https://www.hotelmanagement-network.com/news/accor-and-adani-realty-sign-management-deal-for-four-indian-hotels/"
+      },
+      {
         "titulo": "GTT expands managed services agreement with Accor",
         "fuente": "Hotel Management Network",
         "fecha": "2026-11-25T11:19:45Z",
@@ -160,15 +166,21 @@
         "fuente": "Hotel Dive",
         "fecha": "2026-11-20T14:28:10Z",
         "url": "https://www.hoteldive.com/news/accor-increases-stake-in-ennismore-under-canvas-adds-cabins-ulum-moab/875308/"
-      },
-      {
-        "titulo": "Morgan Stanley cuts Accor on debt concerns and reduced buyback room",
-        "fuente": "Investing.com",
-        "fecha": "2026-11-19T11:02:32Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-cuts-accor-debt-110232606.html"
       }
     ],
     "CHH": [
+      {
+        "titulo": "Marriott Vacations Surges 89% YTD: Is the Rally Still Worth Chasing?",
+        "fuente": "Zacks",
+        "fecha": "2026-12-01T12:53:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-vacations-surges-89-ytd-125300854.html"
+      },
+      {
+        "titulo": "Could Live Event Rewards Alter The Investment Case For Choice Hotels (CHH)?",
+        "fuente": "Simply Wall St.",
+        "fecha": "2026-12-01T08:09:02Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/could-live-event-rewards-alter-080902875.html"
+      },
       {
         "titulo": "Choice Hotels International CHH Detracts Amid Leadership Transition and Inflation Concerns",
         "fuente": "Insider Monkey",
@@ -186,18 +198,6 @@
         "fuente": "Hotel Dive",
         "fecha": "2026-11-06T14:30:17Z",
         "url": "https://www.hoteldive.com/news/remington-names-cto-hersha-sells-boston-hilton/873978/"
-      },
-      {
-        "titulo": "Choice Hotels Stock Gets An Earnings Beat And Higher RevPAR Outlook",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-11-03T07:05:54Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/choice-hotels-stock-gets-earnings-070554763.html"
-      },
-      {
-        "titulo": "Choice Hotels International (CHH) Could Be 3% Above Fair Value After Guidance Upgrade",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-11-03T06:10:15Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/choice-hotels-international-chh-could-061015878.html"
       }
     ]
   }
