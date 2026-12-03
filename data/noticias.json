@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T00:11:31.340409+00:00",
+  "actualizado": "2026-12-03T00:29:15.133339+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -10,37 +10,43 @@
     "RLHA.MX": [],
     "MAR": [
       {
+        "titulo": "Marriott International (MAR) Enters India Outdoor Stays With A New Collection",
+        "fuente": "Simply Wall St.",
+        "fecha": "2026-12-02T20:10:27Z",
+        "url": "https://finance.yahoo.com/real-estate/articles/marriott-international-mar-enters-india-201027288.html"
+      },
+      {
+        "titulo": "Regal Entertainment Inks New Supply Pact With Coke in Another Blow to Pepsi",
+        "fuente": "The Wall Street Journal",
+        "fecha": "2026-12-02T19:34:00Z",
+        "url": "https://www.wsj.com/business/media/regal-entertainment-inks-new-supply-pact-with-coke-in-another-blow-to-pepsi-623a29fd?siteid=yhoof2&yptr=yahoo"
+      },
+      {
+        "titulo": "Marriott (MAR) Up 2.7% Since Last Earnings Report: Can It Continue?",
+        "fuente": "Zacks",
+        "fecha": "2026-12-02T15:30:14Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-mar-2-7-since-153014444.html"
+      },
+      {
+        "titulo": "Peachtree Group opens two extended-stay hotels in Alabama",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-02T09:46:46Z",
+        "url": "https://www.hotelmanagement-network.com/news/peachtree-group-opens-two-extended-stay-hotels-in-alabama/"
+      },
+      {
         "titulo": "Ken Fisher and 9 Other Big Funds Bought Hilton Worldwide Last Quarter, While 5 Sold. Who’s Right?",
         "fuente": "TIKR",
         "fecha": "2026-12-01T15:52:55Z",
         "url": "https://www.tikr.com/blog/ken-fisher-and-9-other-big-funds-bought-hilton-worldwide-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261201-48j6cq9j"
-      },
-      {
-        "titulo": "Marriott and SAMHI Hotels partner for Outdoor Collection’s APAC debut",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-12-01T08:41:07Z",
-        "url": "https://www.hotelmanagement-network.com/news/marriott-samhi-hotels-apac-outdoor-collection/"
-      },
-      {
-        "titulo": "Two points-booking mistakes I made with EVA Air and World of Hyatt — and the lesson",
-        "fuente": "Yahoo Personal Finance",
-        "fecha": "2026-11-23T18:46:49Z",
-        "url": "https://finance.yahoo.com/personal-finance/credit-cards/article/two-points-booking-mistakes-i-made-with-eva-air-and-world-of-hyatt--and-the-lesson-184649376.html"
-      },
-      {
-        "titulo": "Marriott hotels announce major shake-up affecting over 500 workers",
-        "fuente": "TheStreet",
-        "fecha": "2026-11-22T19:33:00Z",
-        "url": "https://www.thestreet.com/employment/marriott-hotels-announce-major-shake-up-affecting-over-500-workers"
-      },
-      {
-        "titulo": "A $1.6 Billion Fund Just Bought These 3 Stocks",
-        "fuente": "TIKR",
-        "fecha": "2026-11-22T16:05:31Z",
-        "url": "https://www.tikr.com/blog/a-1-6-billion-fund-just-bought-these-3-stocks?ref=yahoofinance&tlnk=yf-261122-3wx5vxcw"
       }
     ],
     "HLT": [
+      {
+        "titulo": "Marriott (MAR) Up 2.7% Since Last Earnings Report: Can It Continue?",
+        "fuente": "Zacks",
+        "fecha": "2026-12-02T15:30:14Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-mar-2-7-since-153014444.html"
+      },
       {
         "titulo": "Hilton Worldwide (HLT) Up 4.7% Since Last Earnings Report: Can It Continue?",
         "fuente": "Zacks",
@@ -64,15 +70,15 @@
         "fuente": "Trefis",
         "fecha": "2026-11-21T06:32:47Z",
         "url": "https://www.trefis.com/stock/mar/articles/627178/is-marriott-stock-worth-41x-earnings-next-to-booking/2026-11-20"
-      },
-      {
-        "titulo": "Hotel Stocks Marriott, Hilton, Hyatt Holding Up In Tough Stock Market",
-        "fuente": "Investor's Business Daily",
-        "fecha": "2026-11-19T16:59:43Z",
-        "url": "https://www.investors.com/research/ibd-industry-themes/marriott-stock-mar-hotel-stocks-travel-leisure-vacation-markets-investing/?src=A00220&yptr=yahoo"
       }
     ],
     "H": [
+      {
+        "titulo": "Why Is Choice Hotels (CHH) Up 4.2% Since Last Earnings Report?",
+        "fuente": "Zacks",
+        "fecha": "2026-12-02T15:30:07Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-choice-hotels-chh-4-153007607.html"
+      },
       {
         "titulo": "Marriott Vacations Surges 89% YTD: Is the Rally Still Worth Chasing?",
         "fuente": "Zacks",
@@ -96,12 +102,6 @@
         "fuente": "Yahoo Personal Finance",
         "fecha": "2026-11-23T18:46:49Z",
         "url": "https://finance.yahoo.com/personal-finance/credit-cards/article/two-points-booking-mistakes-i-made-with-eva-air-and-world-of-hyatt--and-the-lesson-184649376.html"
-      },
-      {
-        "titulo": "Is Marriott Stock Worth 41x Earnings Next To Booking?",
-        "fuente": "Trefis",
-        "fecha": "2026-11-21T06:32:47Z",
-        "url": "https://www.trefis.com/stock/mar/articles/627178/is-marriott-stock-worth-41x-earnings-next-to-booking/2026-11-20"
       }
     ],
     "IHG": [
@@ -138,6 +138,12 @@
     ],
     "AC.PA": [
       {
+        "titulo": "Deutsche Bank cuts Accor on debt risks from Ennismore stake deal",
+        "fuente": "Investing.com",
+        "fecha": "2026-12-02T10:37:24Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-cuts-accor-debt-103724929.html"
+      },
+      {
         "titulo": "Accor and Adani Realty sign management deal for four Indian hotels",
         "fuente": "Hotel Management Network",
         "fecha": "2026-12-01T09:36:32Z",
@@ -160,15 +166,21 @@
         "fuente": "Hotel Management Network",
         "fecha": "2026-11-23T08:51:23Z",
         "url": "https://www.hotelmanagement-network.com/news/accor-to-add-nine-new-zealand-properties-via-cp-hotels-deal/"
-      },
-      {
-        "titulo": "Lodging Lowdown: Accor increases stake in Ennismore, Under Canvas adds luxury cabins at Ulum Moab in Utah",
-        "fuente": "Hotel Dive",
-        "fecha": "2026-11-20T14:28:10Z",
-        "url": "https://www.hoteldive.com/news/accor-increases-stake-in-ennismore-under-canvas-adds-cabins-ulum-moab/875308/"
       }
     ],
     "CHH": [
+      {
+        "titulo": "Choice Hotels: 3 Key Takeaways for Long-Term Investors",
+        "fuente": "Motley Fool",
+        "fecha": "2026-12-02T16:38:39Z",
+        "url": "https://www.fool.com/earnings/takeaways/2026/12/02/choice-hotels-3-key-takeaways-for-long-term-investors/"
+      },
+      {
+        "titulo": "Why Is Choice Hotels (CHH) Up 4.2% Since Last Earnings Report?",
+        "fuente": "Zacks",
+        "fecha": "2026-12-02T15:30:07Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-choice-hotels-chh-4-153007607.html"
+      },
       {
         "titulo": "Marriott Vacations Surges 89% YTD: Is the Rally Still Worth Chasing?",
         "fuente": "Zacks",
@@ -186,18 +198,6 @@
         "fuente": "Insider Monkey",
         "fecha": "2026-11-27T16:16:23Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/choice-hotels-international-chh-detracts-161623238.html"
-      },
-      {
-        "titulo": "Lodging Lowdown: Accor increases stake in Ennismore, Under Canvas adds luxury cabins at Ulum Moab in Utah",
-        "fuente": "Hotel Dive",
-        "fecha": "2026-11-20T14:28:10Z",
-        "url": "https://www.hoteldive.com/news/accor-increases-stake-in-ennismore-under-canvas-adds-cabins-ulum-moab/875308/"
-      },
-      {
-        "titulo": "Lodging Lowdown: Remington names CTO, Hersha sells Boston Hilton",
-        "fuente": "Hotel Dive",
-        "fecha": "2026-11-06T14:30:17Z",
-        "url": "https://www.hoteldive.com/news/remington-names-cto-hersha-sells-boston-hilton/873978/"
       }
     ]
   }
