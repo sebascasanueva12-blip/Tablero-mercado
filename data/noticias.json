@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T00:19:10.857259+00:00",
+  "actualizado": "2026-12-04T23:28:57.273415+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -9,6 +9,12 @@
     "FIHO12.MX": [],
     "RLHA.MX": [],
     "MAR": [
+      {
+        "titulo": "Marriott International Stock: Is MAR Outperforming the Consumer Cyclical Sector?",
+        "fuente": "Barchart",
+        "fecha": "2026-12-04T11:02:35Z",
+        "url": "https://www.barchart.com/story/news/9137092/marriott-international-stock-is-mar-outperforming-the-consumer-cyclical-sector"
+      },
       {
         "titulo": "Marriott’s (MAR) Asset-Light Model Is Driving Global Expansion Without the Real Estate Risk",
         "fuente": "Insider Monkey",
@@ -32,12 +38,6 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-03T09:12:45Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-international-mar-fully-valued-091245466.html"
-      },
-      {
-        "titulo": "Is Raised 2026 Outlook Altering The Investment Case For Marriott Stock (MAR)?",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-12-03T08:16:59Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/raised-2026-outlook-altering-investment-081659621.html"
       }
     ],
     "HLT": [
@@ -106,6 +106,12 @@
     ],
     "IHG": [
       {
+        "titulo": "Lodging Lowdown: Hilton wraps $80M renovation on New Orleans hotel, G6 takes control of Canadian franchises",
+        "fuente": "Hotel Dive",
+        "fecha": "2026-12-04T14:19:15Z",
+        "url": "https://www.hoteldive.com/news/hilton-wraps-80m-renovation-g6-canadian-franchisorchise/876404/"
+      },
+      {
         "titulo": "IHG partners with Adilla to open voco Madinah East",
         "fuente": "Hotel Management Network",
         "fecha": "2026-12-03T09:21:27Z",
@@ -128,12 +134,6 @@
         "fuente": "The Wall Street Journal",
         "fecha": "2026-11-20T12:57:00Z",
         "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-chinas-ai-firms-are-hooked-on-nvidia-chips-now-comes-the-withdrawal-57391e23?siteid=yhoof2&yptr=yahoo"
-      },
-      {
-        "titulo": "Hotel Stocks Marriott, Hilton, Hyatt Holding Up In Tough Stock Market",
-        "fuente": "Investor's Business Daily",
-        "fecha": "2026-11-19T16:59:43Z",
-        "url": "https://www.investors.com/research/ibd-industry-themes/marriott-stock-mar-hotel-stocks-travel-leisure-vacation-markets-investing/?src=A00220&yptr=yahoo"
       }
     ],
     "AC.PA": [
