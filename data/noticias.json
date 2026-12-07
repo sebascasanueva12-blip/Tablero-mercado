@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T23:28:57.273415+00:00",
+  "actualizado": "2026-12-07T23:30:28.924479+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -9,6 +9,18 @@
     "FIHO12.MX": [],
     "RLHA.MX": [],
     "MAR": [
+      {
+        "titulo": "Monster Beverage Targets Restaurants and Budget Energy Drinks for Growth",
+        "fuente": "MarketBeat",
+        "fecha": "2026-12-07T07:12:11Z",
+        "url": "https://www.marketbeat.com/instant-alerts/event-monster-beverage-targets-restaurants-and-budget-energy-drinks-for-growth-2026-12-07/?utm_source=yahoofinance&utm_medium=yahoofinance"
+      },
+      {
+        "titulo": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI",
+        "fuente": "24/7 Wall St.",
+        "fecha": "2026-12-05T15:47:34Z",
+        "url": "https://247wallst.com/investing/2026/12/05/a-government-shutdown-could-hit-dec-11-the-same-week-as-the-fed-decision-and-cpi/"
+      },
       {
         "titulo": "Marriott International Stock: Is MAR Outperforming the Consumer Cyclical Sector?",
         "fuente": "Barchart",
@@ -26,21 +38,15 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-03T12:12:06Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-mar-stock-looks-stretched-121206791.html"
-      },
-      {
-        "titulo": "India’s Chalet Hotels plans at least 50% workforce growth by 2030 – report",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-12-03T09:14:58Z",
-        "url": "https://www.hotelmanagement-network.com/news/indias-chalet-hotels-plans-50-workforce-growth-by-2030-report/"
-      },
-      {
-        "titulo": "Is Marriott International (MAR) Fully Valued After Strong Q3 Results And Raised 2026 Outlook?",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-12-03T09:12:45Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-international-mar-fully-valued-091245466.html"
       }
     ],
     "HLT": [
+      {
+        "titulo": "Funds Snap Up Industrial And Travel Stocks Amid Tech Sell-Off",
+        "fuente": "Investor's Business Daily",
+        "fecha": "2026-12-07T17:40:12Z",
+        "url": "https://www.investors.com/research/southwest-stock-industrial-travel-stocks-itt-hilton/?src=A00220&yptr=yahoo"
+      },
       {
         "titulo": "Marriott (MAR) Up 2.7% Since Last Earnings Report: Can It Continue?",
         "fuente": "Zacks",
@@ -64,15 +70,15 @@
         "fuente": "Trefis",
         "fecha": "2026-11-25T11:00:14Z",
         "url": "https://www.trefis.com/stock/hlt/articles/628735/why-is-everybody-paying-a-premium-for-hilton-stock-2/2026-11-25"
-      },
-      {
-        "titulo": "Is Marriott Stock Worth 41x Earnings Next To Booking?",
-        "fuente": "Trefis",
-        "fecha": "2026-11-21T06:32:47Z",
-        "url": "https://www.trefis.com/stock/mar/articles/627178/is-marriott-stock-worth-41x-earnings-next-to-booking/2026-11-20"
       }
     ],
     "H": [
+      {
+        "titulo": "Hyatt Regency Orlando undergoes $72M renovation",
+        "fuente": "Hotel Dive",
+        "fecha": "2026-12-07T14:13:44Z",
+        "url": "https://www.hoteldive.com/news/hyatt-regency-orlando-renovation/876485/"
+      },
       {
         "titulo": "Why Is Choice Hotels (CHH) Up 4.2% Since Last Earnings Report?",
         "fuente": "Zacks",
@@ -96,12 +102,6 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-11-24T22:15:30Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/does-pepsico-pep-change-long-221530250.html"
-      },
-      {
-        "titulo": "Two points-booking mistakes I made with EVA Air and World of Hyatt — and the lesson",
-        "fuente": "Yahoo Personal Finance",
-        "fecha": "2026-11-23T18:46:49Z",
-        "url": "https://finance.yahoo.com/personal-finance/credit-cards/article/two-points-booking-mistakes-i-made-with-eva-air-and-world-of-hyatt--and-the-lesson-184649376.html"
       }
     ],
     "IHG": [
