@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T23:30:28.924479+00:00",
+  "actualizado": "2026-12-08T23:30:28.930136+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -9,6 +9,12 @@
     "FIHO12.MX": [],
     "RLHA.MX": [],
     "MAR": [
+      {
+        "titulo": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+        "fuente": "Investor's Business Daily",
+        "fecha": "2026-12-08T23:14:06Z",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/?src=A00220&yptr=yahoo"
+      },
       {
         "titulo": "Monster Beverage Targets Restaurants and Budget Energy Drinks for Growth",
         "fuente": "MarketBeat",
@@ -32,15 +38,15 @@
         "fuente": "Insider Monkey",
         "fecha": "2026-12-03T23:13:38Z",
         "url": "https://finance.yahoo.com/real-estate/articles/marriott-mar-asset-light-model-231338609.html"
-      },
-      {
-        "titulo": "Marriott (MAR) Stock Looks Stretched As Its 183% Five Year Run Continues",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-12-03T12:12:06Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-mar-stock-looks-stretched-121206791.html"
       }
     ],
     "HLT": [
+      {
+        "titulo": "Is Hilton Worldwide Stock Outperforming the S&P 500?",
+        "fuente": "Barchart",
+        "fecha": "2026-12-08T09:24:02Z",
+        "url": "https://www.barchart.com/story/news/9181430/is-hilton-worldwide-stock-outperforming-the-s-p-500"
+      },
       {
         "titulo": "Funds Snap Up Industrial And Travel Stocks Amid Tech Sell-Off",
         "fuente": "Investor's Business Daily",
@@ -64,12 +70,6 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-11-25T15:13:09Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/does-room-expansion-change-bull-151309221.html"
-      },
-      {
-        "titulo": "Why Is Everybody Paying A Premium For Hilton Stock?",
-        "fuente": "Trefis",
-        "fecha": "2026-11-25T11:00:14Z",
-        "url": "https://www.trefis.com/stock/hlt/articles/628735/why-is-everybody-paying-a-premium-for-hilton-stock-2/2026-11-25"
       }
     ],
     "H": [
@@ -106,6 +106,18 @@
     ],
     "IHG": [
       {
+        "titulo": "SPYR’s Ledjr AI Secures Hotel Finance Automation Contract With Crowne Plaza Toronto and Completes Initial Integration",
+        "fuente": "InvestorsHub",
+        "fecha": "2026-12-08T15:51:48Z",
+        "url": "https://investorshub.advfn.com/market-news/article/41484/spyrs-ledjr-ai-secures-hotel-finance-automation-contract-with-crowne-plaza-toronto-and-completes-initial-integration"
+      },
+      {
+        "titulo": "IHG to introduce Vignette Collection in Giza, Egypt",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-08T10:49:45Z",
+        "url": "https://www.hotelmanagement-network.com/news/ihg-to-introduce-vignette-collection-in-giza-egypt/"
+      },
+      {
         "titulo": "Lodging Lowdown: Hilton wraps $80M renovation on New Orleans hotel, G6 takes control of Canadian franchises",
         "fuente": "Hotel Dive",
         "fecha": "2026-12-04T14:19:15Z",
@@ -122,18 +134,6 @@
         "fuente": "Hotel Management Network",
         "fecha": "2026-11-30T09:25:21Z",
         "url": "https://www.hotelmanagement-network.com/news/ihg-signs-deal-to-debut-voco-brand-in-maldives/"
-      },
-      {
-        "titulo": "InterContinental Hotels Group (LSE:IHG) Stock Looks Overvalued On Cash Flow",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-11-24T02:15:02Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-hotels-group-lse-ihg-021502624.html"
-      },
-      {
-        "titulo": "The Morning Risk Report: China’s AI Firms Are Hooked on Nvidia Chips. Now Comes the Withdrawal.",
-        "fuente": "The Wall Street Journal",
-        "fecha": "2026-11-20T12:57:00Z",
-        "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-chinas-ai-firms-are-hooked-on-nvidia-chips-now-comes-the-withdrawal-57391e23?siteid=yhoof2&yptr=yahoo"
       }
     ],
     "AC.PA": [
