@@ -1,18 +1,43 @@
 {
-  "actualizado": "2026-12-08T23:30:28.930136+00:00",
+  "actualizado": "2026-12-09T23:38:24.764642+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
     "FINN13.MX": [],
     "CIDMEGA.MX": [],
-    "HOTEL.MX": [],
+    "HOTEL.MX": [
+      {
+        "titulo": "Hyatt signs deals to add three Mexican resorts under Unscripted brand",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-09T08:36:01Z",
+        "url": "https://www.hotelmanagement-network.com/news/hyatt-unscripted-brand-three-mexican-resort/"
+      }
+    ],
     "FIHO12.MX": [],
     "RLHA.MX": [],
     "MAR": [
       {
-        "titulo": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+        "titulo": "Marriott Vacations Stock Has Doubled This Year With a New Way to Sell Timeshares",
+        "fuente": "Barrons.com",
+        "fecha": "2026-12-09T20:03:00Z",
+        "url": "https://www.barrons.com/articles/marriott-vacations-stock-timeshare-growth-14581c37?siteid=yhoof2&yptr=yahoo"
+      },
+      {
+        "titulo": "Marriott Vacations' growth outlook suggests its recovery has further to run, Jefferies says",
+        "fuente": "Proactive",
+        "fecha": "2026-12-09T19:30:00Z",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103267/marriott-vacations-growth-outlook-suggests-its-recovery-has-further-to-run-jefferies-says-1103267.html"
+      },
+      {
+        "titulo": "IBD Stock Of The Day Checks In To Buy Zone As Company Defies Inflation",
         "fuente": "Investor's Business Daily",
-        "fecha": "2026-12-08T23:14:06Z",
+        "fecha": "2026-12-09T18:30:50Z",
+        "url": "https://www.investors.com/research/ibd-stock-of-the-day/marriott-mar-stock-travel-stocks/?src=A00220&yptr=yahoo"
+      },
+      {
+        "titulo": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+        "fuente": "Investor's Business Daily",
+        "fecha": "2026-12-09T13:10:19Z",
         "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/?src=A00220&yptr=yahoo"
       },
       {
@@ -20,27 +45,15 @@
         "fuente": "MarketBeat",
         "fecha": "2026-12-07T07:12:11Z",
         "url": "https://www.marketbeat.com/instant-alerts/event-monster-beverage-targets-restaurants-and-budget-energy-drinks-for-growth-2026-12-07/?utm_source=yahoofinance&utm_medium=yahoofinance"
-      },
-      {
-        "titulo": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI",
-        "fuente": "24/7 Wall St.",
-        "fecha": "2026-12-05T15:47:34Z",
-        "url": "https://247wallst.com/investing/2026/12/05/a-government-shutdown-could-hit-dec-11-the-same-week-as-the-fed-decision-and-cpi/"
-      },
-      {
-        "titulo": "Marriott International Stock: Is MAR Outperforming the Consumer Cyclical Sector?",
-        "fuente": "Barchart",
-        "fecha": "2026-12-04T11:02:35Z",
-        "url": "https://www.barchart.com/story/news/9137092/marriott-international-stock-is-mar-outperforming-the-consumer-cyclical-sector"
-      },
-      {
-        "titulo": "Marriott’s (MAR) Asset-Light Model Is Driving Global Expansion Without the Real Estate Risk",
-        "fuente": "Insider Monkey",
-        "fecha": "2026-12-03T23:13:38Z",
-        "url": "https://finance.yahoo.com/real-estate/articles/marriott-mar-asset-light-model-231338609.html"
       }
     ],
     "HLT": [
+      {
+        "titulo": "Why Has Carnival Stock Trailed Hilton?",
+        "fuente": "Trefis",
+        "fecha": "2026-12-09T13:07:51Z",
+        "url": "https://www.trefis.com/stock/ccl/articles/632517/why-has-carnival-stock-trailed-hilton/2026-12-09"
+      },
       {
         "titulo": "Is Hilton Worldwide Stock Outperforming the S&P 500?",
         "fuente": "Barchart",
@@ -64,15 +77,15 @@
         "fuente": "Zacks",
         "fecha": "2026-11-26T15:30:12Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/hilton-worldwide-hlt-4-7-153012917.html"
-      },
-      {
-        "titulo": "Does Room Expansion Change The Bull Case For Hilton Stock?",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-11-25T15:13:09Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/does-room-expansion-change-bull-151309221.html"
       }
     ],
     "H": [
+      {
+        "titulo": "Hyatt signs deals to add three Mexican resorts under Unscripted brand",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-09T08:36:01Z",
+        "url": "https://www.hotelmanagement-network.com/news/hyatt-unscripted-brand-three-mexican-resort/"
+      },
       {
         "titulo": "Hyatt Regency Orlando undergoes $72M renovation",
         "fuente": "Hotel Dive",
@@ -96,12 +109,6 @@
         "fuente": "Hotel Management Network",
         "fecha": "2026-11-26T14:25:44Z",
         "url": "https://www.hotelmanagement-network.com/news/hyatt-signs-agreement-with-sidg-to-develop-hotel-at-gold-coast/"
-      },
-      {
-        "titulo": "Does PepsiCo (PEP) Change Its Long Term Case With Its Efficiency Reset?",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-11-24T22:15:30Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/does-pepsico-pep-change-long-221530250.html"
       }
     ],
     "IHG": [
@@ -138,6 +145,12 @@
     ],
     "AC.PA": [
       {
+        "titulo": "Accor closes €975m Essendi stake sale to Blackstone and Colony IM",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-09T11:07:04Z",
+        "url": "https://www.hotelmanagement-network.com/news/accor-closes-e975m-essendi-stake-sale-to-blackstone-and-colony-im/"
+      },
+      {
         "titulo": "Hotel chains expand through partnerships and new openings",
         "fuente": "Hotel Management Network",
         "fecha": "2026-12-03T10:10:50Z",
@@ -160,12 +173,6 @@
         "fuente": "Hotel Management Network",
         "fecha": "2026-12-01T09:36:32Z",
         "url": "https://www.hotelmanagement-network.com/news/accor-and-adani-realty-sign-management-deal-for-four-indian-hotels/"
-      },
-      {
-        "titulo": "GTT expands managed services agreement with Accor",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-11-25T11:19:45Z",
-        "url": "https://www.hotelmanagement-network.com/news/gtt-expands-managed-services-agreement-with-accor/"
       }
     ],
     "CHH": [
