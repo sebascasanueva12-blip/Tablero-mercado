@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T23:38:24.764642+00:00",
+  "actualizado": "2026-12-10T23:47:08.309600+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -17,6 +17,18 @@
     "RLHA.MX": [],
     "MAR": [
       {
+        "titulo": "Travel Stocks Are Cashing In on the Gift of Experiences",
+        "fuente": "Barrons.com",
+        "fecha": "2026-12-10T19:06:00Z",
+        "url": "https://www.barrons.com/articles/travel-stocks-holiday-spending-experiences-a229d1cb?siteid=yhoof2&yptr=yahoo"
+      },
+      {
+        "titulo": "Why Is Everybody Paying A Premium For Marriott Stock?",
+        "fuente": "Trefis",
+        "fecha": "2026-12-10T12:13:50Z",
+        "url": "https://www.trefis.com/stock/mar/articles/633531/why-is-everybody-paying-a-premium-for-marriott-stock/2026-12-10"
+      },
+      {
         "titulo": "Marriott Vacations Stock Has Doubled This Year With a New Way to Sell Timeshares",
         "fuente": "Barrons.com",
         "fecha": "2026-12-09T20:03:00Z",
@@ -33,18 +45,6 @@
         "fuente": "Investor's Business Daily",
         "fecha": "2026-12-09T18:30:50Z",
         "url": "https://www.investors.com/research/ibd-stock-of-the-day/marriott-mar-stock-travel-stocks/?src=A00220&yptr=yahoo"
-      },
-      {
-        "titulo": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-        "fuente": "Investor's Business Daily",
-        "fecha": "2026-12-09T13:10:19Z",
-        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/?src=A00220&yptr=yahoo"
-      },
-      {
-        "titulo": "Monster Beverage Targets Restaurants and Budget Energy Drinks for Growth",
-        "fuente": "MarketBeat",
-        "fecha": "2026-12-07T07:12:11Z",
-        "url": "https://www.marketbeat.com/instant-alerts/event-monster-beverage-targets-restaurants-and-budget-energy-drinks-for-growth-2026-12-07/?utm_source=yahoofinance&utm_medium=yahoofinance"
       }
     ],
     "HLT": [
@@ -81,6 +81,24 @@
     ],
     "H": [
       {
+        "titulo": "Travel Stocks Are Cashing In on the Gift of Experiences",
+        "fuente": "Barrons.com",
+        "fecha": "2026-12-10T19:06:00Z",
+        "url": "https://www.barrons.com/articles/travel-stocks-holiday-spending-experiences-a229d1cb?siteid=yhoof2&yptr=yahoo"
+      },
+      {
+        "titulo": "Mizuho’s Americas top picks: 10 stocks to watch across key sectors",
+        "fuente": "Investing.com",
+        "fecha": "2026-12-10T17:01:35Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-americas-top-picks-10-170135219.html"
+      },
+      {
+        "titulo": "This is Mizuho’s top lodging stock pick after management meet",
+        "fuente": "Investing.com",
+        "fecha": "2026-12-10T14:58:16Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-top-lodging-stock-pick-145816612.html"
+      },
+      {
         "titulo": "Hyatt signs deals to add three Mexican resorts under Unscripted brand",
         "fuente": "Hotel Management Network",
         "fecha": "2026-12-09T08:36:01Z",
@@ -91,59 +109,47 @@
         "fuente": "Hotel Dive",
         "fecha": "2026-12-07T14:13:44Z",
         "url": "https://www.hoteldive.com/news/hyatt-regency-orlando-renovation/876485/"
-      },
-      {
-        "titulo": "Why Is Choice Hotels (CHH) Up 4.2% Since Last Earnings Report?",
-        "fuente": "Zacks",
-        "fecha": "2026-12-02T15:30:07Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-choice-hotels-chh-4-153007607.html"
-      },
-      {
-        "titulo": "Marriott Vacations Surges 89% YTD: Is the Rally Still Worth Chasing?",
-        "fuente": "Zacks",
-        "fecha": "2026-12-01T12:53:00Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-vacations-surges-89-ytd-125300854.html"
-      },
-      {
-        "titulo": "Hyatt signs agreement with SIDG to develop hotel at Gold Coast",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-11-26T14:25:44Z",
-        "url": "https://www.hotelmanagement-network.com/news/hyatt-signs-agreement-with-sidg-to-develop-hotel-at-gold-coast/"
       }
     ],
     "IHG": [
+      {
+        "titulo": "InterContinental Hotels Group (LSE:IHG) Looks 7% Overvalued As Board Change Raises Fresh Questions",
+        "fuente": "Simply Wall St.",
+        "fecha": "2026-12-10T16:08:21Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-hotels-group-lse-ihg-160821215.html"
+      },
+      {
+        "titulo": "InterContinental Hotels Group (LSE:IHG) Stock Looks Pricey Following Its 241% Five Year Run",
+        "fuente": "Simply Wall St.",
+        "fecha": "2026-12-10T15:13:50Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-hotels-group-lse-ihg-151350716.html"
+      },
+      {
+        "titulo": "What Is InterContinental Hotels Group (LSE:IHG) Doing With Its First Giza Hotel?",
+        "fuente": "Simply Wall St.",
+        "fecha": "2026-12-10T13:12:43Z",
+        "url": "https://finance.yahoo.com/real-estate/articles/intercontinental-hotels-group-lse-ihg-131243716.html"
+      },
+      {
+        "titulo": "IHG signs deal to bring InterContinental brand to Indonesia’s Yogyakarta",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-10T11:15:17Z",
+        "url": "https://www.hotelmanagement-network.com/news/ihg-signs-deal-to-bring-intercontinental-brand-to-indonesias-yogyakarta/"
+      },
       {
         "titulo": "SPYR’s Ledjr AI Secures Hotel Finance Automation Contract With Crowne Plaza Toronto and Completes Initial Integration",
         "fuente": "InvestorsHub",
         "fecha": "2026-12-08T15:51:48Z",
         "url": "https://investorshub.advfn.com/market-news/article/41484/spyrs-ledjr-ai-secures-hotel-finance-automation-contract-with-crowne-plaza-toronto-and-completes-initial-integration"
-      },
-      {
-        "titulo": "IHG to introduce Vignette Collection in Giza, Egypt",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-12-08T10:49:45Z",
-        "url": "https://www.hotelmanagement-network.com/news/ihg-to-introduce-vignette-collection-in-giza-egypt/"
-      },
-      {
-        "titulo": "Lodging Lowdown: Hilton wraps $80M renovation on New Orleans hotel, G6 takes control of Canadian franchises",
-        "fuente": "Hotel Dive",
-        "fecha": "2026-12-04T14:19:15Z",
-        "url": "https://www.hoteldive.com/news/hilton-wraps-80m-renovation-g6-canadian-franchisorchise/876404/"
-      },
-      {
-        "titulo": "IHG partners with Adilla to open voco Madinah East",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-12-03T09:21:27Z",
-        "url": "https://www.hotelmanagement-network.com/news/ihg-partners-with-adilla-to-open-voco-madinah-east/"
-      },
-      {
-        "titulo": "IHG signs deal to debut voco brand in Maldives",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-11-30T09:25:21Z",
-        "url": "https://www.hotelmanagement-network.com/news/ihg-signs-deal-to-debut-voco-brand-in-maldives/"
       }
     ],
     "AC.PA": [
+      {
+        "titulo": "Accor taps 3 deputy CEOs as it prepares for Bazin’s departure",
+        "fuente": "Hotel Dive",
+        "fecha": "2026-12-10T21:17:53Z",
+        "url": "https://www.hoteldive.com/news/accor-appoints-deputy-chief-executive-officers/877027/"
+      },
       {
         "titulo": "Accor closes €975m Essendi stake sale to Blackstone and Colony IM",
         "fuente": "Hotel Management Network",
@@ -167,12 +173,6 @@
         "fuente": "Investing.com",
         "fecha": "2026-12-02T10:37:24Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-cuts-accor-debt-103724929.html"
-      },
-      {
-        "titulo": "Accor and Adani Realty sign management deal for four Indian hotels",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-12-01T09:36:32Z",
-        "url": "https://www.hotelmanagement-network.com/news/accor-and-adani-realty-sign-management-deal-for-four-indian-hotels/"
       }
     ],
     "CHH": [
