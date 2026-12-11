@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T23:47:08.309600+00:00",
+  "actualizado": "2026-12-11T23:36:25.305253+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -16,6 +16,12 @@
     "FIHO12.MX": [],
     "RLHA.MX": [],
     "MAR": [
+      {
+        "titulo": "Marriott International (MAR) Maps Out 2027 Luxury Openings Across The Caribbean And Latin America",
+        "fuente": "Simply Wall St.",
+        "fecha": "2026-12-11T04:32:33Z",
+        "url": "https://finance.yahoo.com/real-estate/articles/marriott-international-mar-maps-2027-043233060.html"
+      },
       {
         "titulo": "Travel Stocks Are Cashing In on the Gift of Experiences",
         "fuente": "Barrons.com",
@@ -39,15 +45,15 @@
         "fuente": "Proactive",
         "fecha": "2026-12-09T19:30:00Z",
         "url": "https://www.proactiveinvestors.com/companies/news/1103267/marriott-vacations-growth-outlook-suggests-its-recovery-has-further-to-run-jefferies-says-1103267.html"
-      },
-      {
-        "titulo": "IBD Stock Of The Day Checks In To Buy Zone As Company Defies Inflation",
-        "fuente": "Investor's Business Daily",
-        "fecha": "2026-12-09T18:30:50Z",
-        "url": "https://www.investors.com/research/ibd-stock-of-the-day/marriott-mar-stock-travel-stocks/?src=A00220&yptr=yahoo"
       }
     ],
     "HLT": [
+      {
+        "titulo": "Is the Options Market Predicting a Spike in Hilton Worldwide Stock?",
+        "fuente": "Zacks",
+        "fecha": "2026-12-11T12:54:00Z",
+        "url": "https://finance.yahoo.com/markets/options/articles/options-market-predicting-spike-hilton-125400414.html"
+      },
       {
         "titulo": "Why Has Carnival Stock Trailed Hilton?",
         "fuente": "Trefis",
@@ -71,12 +77,6 @@
         "fuente": "Zacks",
         "fecha": "2026-12-02T15:30:14Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-mar-2-7-since-153014444.html"
-      },
-      {
-        "titulo": "Hilton Worldwide (HLT) Up 4.7% Since Last Earnings Report: Can It Continue?",
-        "fuente": "Zacks",
-        "fecha": "2026-11-26T15:30:12Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/hilton-worldwide-hlt-4-7-153012917.html"
       }
     ],
     "H": [
@@ -145,6 +145,18 @@
     ],
     "AC.PA": [
       {
+        "titulo": "Accor (ENXTPA:AC) Stock May Be 39% Undervalued After Buyback Launch",
+        "fuente": "Simply Wall St.",
+        "fecha": "2026-12-11T07:12:27Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/accor-enxtpa-ac-stock-may-071227865.html"
+      },
+      {
+        "titulo": "Accor (ENXTPA:AC) Completes €975 Million Essendi Exit And Sets Up Share Buyback",
+        "fuente": "Simply Wall St.",
+        "fecha": "2026-12-11T02:17:34Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/accor-enxtpa-ac-completes-975-021734502.html"
+      },
+      {
         "titulo": "Accor taps 3 deputy CEOs as it prepares for Bazin’s departure",
         "fuente": "Hotel Dive",
         "fecha": "2026-12-10T21:17:53Z",
@@ -161,18 +173,6 @@
         "fuente": "Hotel Management Network",
         "fecha": "2026-12-03T10:10:50Z",
         "url": "https://www.hotelmanagement-network.com/features/hotel-chains-expand-through-partnerships-and-new-openings/"
-      },
-      {
-        "titulo": "India’s Chalet Hotels plans at least 50% workforce growth by 2030 – report",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-12-03T09:14:58Z",
-        "url": "https://www.hotelmanagement-network.com/news/indias-chalet-hotels-plans-50-workforce-growth-by-2030-report/"
-      },
-      {
-        "titulo": "Deutsche Bank cuts Accor on debt risks from Ennismore stake deal",
-        "fuente": "Investing.com",
-        "fecha": "2026-12-02T10:37:24Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-cuts-accor-debt-103724929.html"
       }
     ],
     "CHH": [

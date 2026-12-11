@@ -9,19 +9,19 @@
   },
   {
     "ticker": "HCITY.MX",
-    "precio": 6.0,
+    "precio": 5.98,
     "min_52s": 5.35,
     "max_52s": 6.5,
     "mediana_52s": 6.01,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
   },
   {
     "ticker": "FINN13.MX",
-    "precio": 4.65,
+    "precio": 4.69,
     "min_52s": 4.3259,
     "max_52s": 5.3146,
     "mediana_52s": 4.7526,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
   },
   {
     "ticker": "CIDMEGA.MX",
@@ -36,79 +36,79 @@
     "precio": 5.0,
     "min_52s": 3.6813,
     "max_52s": 5.35,
-    "mediana_52s": 4.6762,
+    "mediana_52s": 4.68,
     "fecha": "2026-12-08"
   },
   {
     "ticker": "FIHO12.MX",
-    "precio": 7.5,
+    "precio": 7.54,
     "min_52s": 6.7691,
     "max_52s": 7.63,
     "mediana_52s": 7.3932,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
   },
   {
     "ticker": "RLHA.MX",
     "precio": 15.0,
     "min_52s": 15.0,
     "max_52s": 16.75,
-    "mediana_52s": 16.45,
+    "mediana_52s": 15.46,
     "fecha": "2026-12-03"
   },
   {
     "ticker": "MAR",
-    "precio": 421.29,
-    "min_52s": 294.2014,
+    "precio": 417.82,
+    "min_52s": 296.4442,
     "max_52s": 432.09,
-    "mediana_52s": 355.9888,
-    "fecha": "2026-12-10"
+    "mediana_52s": 355.9941,
+    "fecha": "2026-12-11"
   },
   {
     "ticker": "HLT",
-    "precio": 365.64,
-    "min_52s": 277.6801,
+    "precio": 365.18,
+    "min_52s": 279.7363,
     "max_52s": 379.6056,
-    "mediana_52s": 321.0837,
-    "fecha": "2026-12-10"
+    "mediana_52s": 321.4428,
+    "fecha": "2026-12-11"
   },
   {
     "ticker": "H",
-    "precio": 191.09,
+    "precio": 191.77,
     "min_52s": 138.9552,
     "max_52s": 201.7529,
-    "mediana_52s": 168.0563,
-    "fecha": "2026-12-10"
+    "mediana_52s": 168.3622,
+    "fecha": "2026-12-11"
   },
   {
     "ticker": "IHG",
-    "precio": 179.94,
+    "precio": 180.14,
     "min_52s": 127.2504,
     "max_52s": 183.11,
-    "mediana_52s": 154.85,
-    "fecha": "2026-12-10"
+    "mediana_52s": 154.912,
+    "fecha": "2026-12-11"
   },
   {
     "ticker": "AC.PA",
     "precio": null,
     "min_52s": 38.3661,
     "max_52s": 52.76,
-    "mediana_52s": 46.04,
-    "fecha": "2026-12-10"
+    "mediana_52s": 46.05,
+    "fecha": "2026-12-11"
   },
   {
     "ticker": "CHH",
-    "precio": 121.48,
-    "min_52s": 88.0838,
-    "max_52s": 124.97,
-    "mediana_52s": 107.2054,
-    "fecha": "2026-12-10"
+    "precio": 125.11,
+    "min_52s": 89.7945,
+    "max_52s": 125.11,
+    "mediana_52s": 107.2946,
+    "fecha": "2026-12-11"
   },
   {
     "ticker": "EURUSD=X",
-    "precio": 1.0768,
-    "min_52s": 1.0768,
+    "precio": 1.0791,
+    "min_52s": 1.0791,
     "max_52s": 1.2018,
-    "mediana_52s": 1.1584,
-    "fecha": "2026-12-10"
+    "mediana_52s": 1.1581,
+    "fecha": "2026-12-11"
   }
 ]
