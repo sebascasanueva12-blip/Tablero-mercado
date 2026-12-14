@@ -1,11 +1,6 @@
 [
   {
     "ticker": "POSADASA.MX",
-    "semana": "2025-12-08",
-    "cierre": 27.6735
-  },
-  {
-    "ticker": "POSADASA.MX",
     "semana": "2025-12-15",
     "cierre": 28.6618
   },
@@ -266,11 +261,6 @@
   },
   {
     "ticker": "HCITY.MX",
-    "semana": "2025-12-08",
-    "cierre": 6.3
-  },
-  {
-    "ticker": "HCITY.MX",
     "semana": "2025-12-15",
     "cierre": 6.1
   },
@@ -527,12 +517,12 @@
   {
     "ticker": "HCITY.MX",
     "semana": "2026-12-07",
-    "cierre": 5.98
+    "cierre": 6.0
   },
   {
-    "ticker": "FINN13.MX",
-    "semana": "2025-12-08",
-    "cierre": 4.6154
+    "ticker": "HCITY.MX",
+    "semana": "2026-12-14",
+    "cierre": 6.0
   },
   {
     "ticker": "FINN13.MX",
@@ -795,9 +785,9 @@
     "cierre": 4.69
   },
   {
-    "ticker": "CIDMEGA.MX",
-    "semana": "2025-12-08",
-    "cierre": 25.0
+    "ticker": "FINN13.MX",
+    "semana": "2026-12-14",
+    "cierre": 4.67
   },
   {
     "ticker": "CIDMEGA.MX",
@@ -1061,11 +1051,6 @@
   },
   {
     "ticker": "HOTEL.MX",
-    "semana": "2025-12-08",
-    "cierre": 3.731
-  },
-  {
-    "ticker": "HOTEL.MX",
     "semana": "2025-12-15",
     "cierre": 3.9599
   },
@@ -1323,11 +1308,6 @@
     "ticker": "HOTEL.MX",
     "semana": "2026-12-07",
     "cierre": 5.0
-  },
-  {
-    "ticker": "FIHO12.MX",
-    "semana": "2025-12-08",
-    "cierre": 7.4878
   },
   {
     "ticker": "FIHO12.MX",
@@ -1590,9 +1570,9 @@
     "cierre": 7.54
   },
   {
-    "ticker": "RLHA.MX",
-    "semana": "2025-12-08",
-    "cierre": 16.75
+    "ticker": "FIHO12.MX",
+    "semana": "2026-12-14",
+    "cierre": 7.51
   },
   {
     "ticker": "RLHA.MX",
@@ -1853,11 +1833,6 @@
     "ticker": "RLHA.MX",
     "semana": "2026-12-07",
     "cierre": 15.0
-  },
-  {
-    "ticker": "MAR",
-    "semana": "2025-12-08",
-    "cierre": 296.4442
   },
   {
     "ticker": "MAR",
@@ -2120,14 +2095,14 @@
     "cierre": 417.82
   },
   {
-    "ticker": "HLT",
-    "semana": "2025-12-08",
-    "cierre": 279.7363
+    "ticker": "MAR",
+    "semana": "2026-12-14",
+    "cierre": 409.43
   },
   {
     "ticker": "HLT",
     "semana": "2025-12-15",
-    "cierre": 291.7247
+    "cierre": 291.7248
   },
   {
     "ticker": "HLT",
@@ -2137,7 +2112,7 @@
   {
     "ticker": "HLT",
     "semana": "2025-12-29",
-    "cierre": 292.4535
+    "cierre": 292.4534
   },
   {
     "ticker": "HLT",
@@ -2212,7 +2187,7 @@
   {
     "ticker": "HLT",
     "semana": "2026-04-13",
-    "cierre": 340.5778
+    "cierre": 340.5779
   },
   {
     "ticker": "HLT",
@@ -2385,9 +2360,9 @@
     "cierre": 365.18
   },
   {
-    "ticker": "H",
-    "semana": "2025-12-08",
-    "cierre": 161.0004
+    "ticker": "HLT",
+    "semana": "2026-12-14",
+    "cierre": 360.79
   },
   {
     "ticker": "H",
@@ -2472,7 +2447,7 @@
   {
     "ticker": "H",
     "semana": "2026-04-06",
-    "cierre": 154.8657
+    "cierre": 154.8656
   },
   {
     "ticker": "H",
@@ -2650,9 +2625,9 @@
     "cierre": 191.77
   },
   {
-    "ticker": "IHG",
-    "semana": "2025-12-08",
-    "cierre": 136.8953
+    "ticker": "H",
+    "semana": "2026-12-14",
+    "cierre": 190.42
   },
   {
     "ticker": "IHG",
@@ -2915,9 +2890,9 @@
     "cierre": 180.14
   },
   {
-    "ticker": "AC.PA",
-    "semana": "2025-12-08",
-    "cierre": 45.4566
+    "ticker": "IHG",
+    "semana": "2026-12-14",
+    "cierre": 177.01
   },
   {
     "ticker": "AC.PA",
@@ -3181,11 +3156,6 @@
   },
   {
     "ticker": "CHH",
-    "semana": "2025-12-08",
-    "cierre": 90.2691
-  },
-  {
-    "ticker": "CHH",
     "semana": "2025-12-15",
     "cierre": 95.8757
   },
@@ -3443,6 +3413,11 @@
     "ticker": "CHH",
     "semana": "2026-12-07",
     "cierre": 125.11
+  },
+  {
+    "ticker": "CHH",
+    "semana": "2026-12-14",
+    "cierre": 119.36
   },
   {
     "ticker": "EURUSD=X",
@@ -3707,6 +3682,11 @@
   {
     "ticker": "EURUSD=X",
     "semana": "2026-12-07",
-    "cierre": 1.0791
+    "cierre": 1.0789
+  },
+  {
+    "ticker": "EURUSD=X",
+    "semana": "2026-12-14",
+    "cierre": 1.0745
   }
 ]

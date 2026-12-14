@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T23:36:25.305253+00:00",
+  "actualizado": "2026-12-14T23:45:43.546068+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -17,6 +17,18 @@
     "RLHA.MX": [],
     "MAR": [
       {
+        "titulo": "Marriott International invests in Oyo parent Prism’s IPO – report",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-14T09:02:58Z",
+        "url": "https://www.hotelmanagement-network.com/news/marriott-invests-oyo-parent-prism/"
+      },
+      {
+        "titulo": "3 Dividend Stocks That Collect Hotel Revenue Without Owning Most of the Hotels",
+        "fuente": "24/7 Wall St.",
+        "fecha": "2026-12-13T13:07:10Z",
+        "url": "https://247wallst.com/investing/2026/12/13/3-dividend-stocks-that-collect-hotel-revenue-without-owning-most-of-the-hotels/"
+      },
+      {
         "titulo": "Marriott International (MAR) Maps Out 2027 Luxury Openings Across The Caribbean And Latin America",
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-11T04:32:33Z",
@@ -33,50 +45,38 @@
         "fuente": "Trefis",
         "fecha": "2026-12-10T12:13:50Z",
         "url": "https://www.trefis.com/stock/mar/articles/633531/why-is-everybody-paying-a-premium-for-marriott-stock/2026-12-10"
-      },
-      {
-        "titulo": "Marriott Vacations Stock Has Doubled This Year With a New Way to Sell Timeshares",
-        "fuente": "Barrons.com",
-        "fecha": "2026-12-09T20:03:00Z",
-        "url": "https://www.barrons.com/articles/marriott-vacations-stock-timeshare-growth-14581c37?siteid=yhoof2&yptr=yahoo"
-      },
-      {
-        "titulo": "Marriott Vacations' growth outlook suggests its recovery has further to run, Jefferies says",
-        "fuente": "Proactive",
-        "fecha": "2026-12-09T19:30:00Z",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103267/marriott-vacations-growth-outlook-suggests-its-recovery-has-further-to-run-jefferies-says-1103267.html"
       }
     ],
     "HLT": [
       {
-        "titulo": "Is the Options Market Predicting a Spike in Hilton Worldwide Stock?",
-        "fuente": "Zacks",
-        "fecha": "2026-12-11T12:54:00Z",
-        "url": "https://finance.yahoo.com/markets/options/articles/options-market-predicting-spike-hilton-125400414.html"
+        "titulo": "Anthropic, GM, and Hilton stocks set to join the Nasdaq-100 next week, while CoreWeave will get booted",
+        "fuente": "Yahoo Finance",
+        "fecha": "2026-12-14T17:07:24Z",
+        "url": "https://finance.yahoo.com/markets/article/anthropic-gm-and-hilton-stocks-set-to-join-the-nasdaq-100-next-week-while-coreweave-will-get-booted-170724636.html"
       },
       {
-        "titulo": "Why Has Carnival Stock Trailed Hilton?",
-        "fuente": "Trefis",
-        "fecha": "2026-12-09T13:07:51Z",
-        "url": "https://www.trefis.com/stock/ccl/articles/632517/why-has-carnival-stock-trailed-hilton/2026-12-09"
+        "titulo": "NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing",
+        "fuente": "Stocktwits",
+        "fecha": "2026-12-14T05:40:56Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nbis-remains-only-neocloud-in-nasdaq-100-after-core-weave-booted-out-in-rebalancing/cN5vlddR9CL"
       },
       {
-        "titulo": "Is Hilton Worldwide Stock Outperforming the S&P 500?",
-        "fuente": "Barchart",
-        "fecha": "2026-12-08T09:24:02Z",
-        "url": "https://www.barchart.com/story/news/9181430/is-hilton-worldwide-stock-outperforming-the-s-p-500"
+        "titulo": "3 Dividend Stocks That Collect Hotel Revenue Without Owning Most of the Hotels",
+        "fuente": "24/7 Wall St.",
+        "fecha": "2026-12-13T13:07:10Z",
+        "url": "https://247wallst.com/investing/2026/12/13/3-dividend-stocks-that-collect-hotel-revenue-without-owning-most-of-the-hotels/"
       },
       {
-        "titulo": "Funds Snap Up Industrial And Travel Stocks Amid Tech Sell-Off",
-        "fuente": "Investor's Business Daily",
-        "fecha": "2026-12-07T17:40:12Z",
-        "url": "https://www.investors.com/research/southwest-stock-industrial-travel-stocks-itt-hilton/?src=A00220&yptr=yahoo"
+        "titulo": "Hilton (HLT) Stock Could Be 46% Above Fair Value On Signia Debut",
+        "fuente": "Simply Wall St.",
+        "fecha": "2026-12-13T11:07:44Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/hilton-hlt-stock-could-46-110744530.html"
       },
       {
-        "titulo": "Marriott (MAR) Up 2.7% Since Last Earnings Report: Can It Continue?",
-        "fuente": "Zacks",
-        "fecha": "2026-12-02T15:30:14Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-mar-2-7-since-153014444.html"
+        "titulo": "Hilton Worldwide Holdings (HLT) Could Be 1% Undervalued As Signia Indianapolis Opens",
+        "fuente": "Simply Wall St.",
+        "fecha": "2026-12-13T09:07:09Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/hilton-worldwide-holdings-hlt-could-090709385.html"
       }
     ],
     "H": [
@@ -113,6 +113,12 @@
     ],
     "IHG": [
       {
+        "titulo": "Atwell expands Greater China presence with Hangzhou opening",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-14T09:37:04Z",
+        "url": "https://www.hotelmanagement-network.com/news/atwell-expands-greater-china-presence-with-hangzhou-opening/"
+      },
+      {
         "titulo": "InterContinental Hotels Group (LSE:IHG) Looks 7% Overvalued As Board Change Raises Fresh Questions",
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-10T16:08:21Z",
@@ -135,12 +141,6 @@
         "fuente": "Hotel Management Network",
         "fecha": "2026-12-10T11:15:17Z",
         "url": "https://www.hotelmanagement-network.com/news/ihg-signs-deal-to-bring-intercontinental-brand-to-indonesias-yogyakarta/"
-      },
-      {
-        "titulo": "SPYR’s Ledjr AI Secures Hotel Finance Automation Contract With Crowne Plaza Toronto and Completes Initial Integration",
-        "fuente": "InvestorsHub",
-        "fecha": "2026-12-08T15:51:48Z",
-        "url": "https://investorshub.advfn.com/market-news/article/41484/spyrs-ledjr-ai-secures-hotel-finance-automation-contract-with-crowne-plaza-toronto-and-completes-initial-integration"
       }
     ],
     "AC.PA": [
@@ -177,6 +177,12 @@
     ],
     "CHH": [
       {
+        "titulo": "3 Dividend Stocks That Collect Hotel Revenue Without Owning Most of the Hotels",
+        "fuente": "24/7 Wall St.",
+        "fecha": "2026-12-13T13:07:10Z",
+        "url": "https://247wallst.com/investing/2026/12/13/3-dividend-stocks-that-collect-hotel-revenue-without-owning-most-of-the-hotels/"
+      },
+      {
         "titulo": "Choice Hotels: 3 Key Takeaways for Long-Term Investors",
         "fuente": "Motley Fool",
         "fecha": "2026-12-02T16:38:39Z",
@@ -199,12 +205,6 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-01T08:09:02Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/could-live-event-rewards-alter-080902875.html"
-      },
-      {
-        "titulo": "Choice Hotels International CHH Detracts Amid Leadership Transition and Inflation Concerns",
-        "fuente": "Insider Monkey",
-        "fecha": "2026-11-27T16:16:23Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/choice-hotels-international-chh-detracts-161623238.html"
       }
     ]
   }

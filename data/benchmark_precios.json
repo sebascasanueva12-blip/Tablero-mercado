@@ -9,19 +9,19 @@
   },
   {
     "ticker": "HCITY.MX",
-    "precio": 5.98,
+    "precio": 6.0,
     "min_52s": 5.35,
     "max_52s": 6.5,
     "mediana_52s": 6.01,
-    "fecha": "2026-12-11"
+    "fecha": "2026-12-14"
   },
   {
     "ticker": "FINN13.MX",
-    "precio": 4.69,
+    "precio": 4.67,
     "min_52s": 4.3259,
     "max_52s": 5.3146,
     "mediana_52s": 4.7526,
-    "fecha": "2026-12-11"
+    "fecha": "2026-12-14"
   },
   {
     "ticker": "CIDMEGA.MX",
@@ -41,11 +41,11 @@
   },
   {
     "ticker": "FIHO12.MX",
-    "precio": 7.54,
+    "precio": 7.51,
     "min_52s": 6.7691,
     "max_52s": 7.63,
     "mediana_52s": 7.3932,
-    "fecha": "2026-12-11"
+    "fecha": "2026-12-14"
   },
   {
     "ticker": "RLHA.MX",
@@ -57,58 +57,58 @@
   },
   {
     "ticker": "MAR",
-    "precio": 417.82,
-    "min_52s": 296.4442,
+    "precio": 409.43,
+    "min_52s": 303.6389,
     "max_52s": 432.09,
-    "mediana_52s": 355.9941,
-    "fecha": "2026-12-11"
+    "mediana_52s": 356.0168,
+    "fecha": "2026-12-14"
   },
   {
     "ticker": "HLT",
-    "precio": 365.18,
-    "min_52s": 279.7363,
+    "precio": 360.79,
+    "min_52s": 285.2564,
     "max_52s": 379.6056,
-    "mediana_52s": 321.4428,
-    "fecha": "2026-12-11"
+    "mediana_52s": 321.591,
+    "fecha": "2026-12-14"
   },
   {
     "ticker": "H",
-    "precio": 191.77,
+    "precio": 190.42,
     "min_52s": 138.9552,
     "max_52s": 201.7529,
-    "mediana_52s": 168.3622,
-    "fecha": "2026-12-11"
+    "mediana_52s": 168.4749,
+    "fecha": "2026-12-14"
   },
   {
     "ticker": "IHG",
-    "precio": 180.14,
-    "min_52s": 127.2504,
+    "precio": 177.01,
+    "min_52s": 127.2503,
     "max_52s": 183.11,
-    "mediana_52s": 154.912,
-    "fecha": "2026-12-11"
+    "mediana_52s": 155.0016,
+    "fecha": "2026-12-14"
   },
   {
     "ticker": "AC.PA",
     "precio": null,
     "min_52s": 38.3661,
     "max_52s": 52.76,
-    "mediana_52s": 46.05,
-    "fecha": "2026-12-11"
+    "mediana_52s": 46.07,
+    "fecha": "2026-12-14"
   },
   {
     "ticker": "CHH",
-    "precio": 125.11,
+    "precio": 119.36,
     "min_52s": 89.7945,
     "max_52s": 125.11,
-    "mediana_52s": 107.2946,
-    "fecha": "2026-12-11"
+    "mediana_52s": 107.3672,
+    "fecha": "2026-12-14"
   },
   {
     "ticker": "EURUSD=X",
-    "precio": 1.0791,
-    "min_52s": 1.0791,
+    "precio": 1.0745,
+    "min_52s": 1.0745,
     "max_52s": 1.2018,
-    "mediana_52s": 1.1581,
-    "fecha": "2026-12-11"
+    "mediana_52s": 1.1578,
+    "fecha": "2026-12-14"
   }
 ]
