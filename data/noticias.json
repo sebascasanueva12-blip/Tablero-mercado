@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T23:45:43.546068+00:00",
+  "actualizado": "2026-12-16T09:56:49.027455+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -17,6 +17,18 @@
     "RLHA.MX": [],
     "MAR": [
       {
+        "titulo": "Dow Jones Credit Card Giant Visa, GE Aerospace In Or Near Buy Zones",
+        "fuente": "Investor's Business Daily",
+        "fecha": "2026-12-15T17:10:25Z",
+        "url": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-visa-stock-v-new-buy-point/?src=A00220&yptr=yahoo"
+      },
+      {
+        "titulo": "Marcus Hotels and PGSA to acquire Hotel Paseo in California",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-15T09:24:20Z",
+        "url": "https://www.hotelmanagement-network.com/news/marcus-hotels-and-pgsa-to-acquire-hotel-paseo-in-california/"
+      },
+      {
         "titulo": "Marriott International invests in Oyo parent Prism’s IPO – report",
         "fuente": "Hotel Management Network",
         "fecha": "2026-12-14T09:02:58Z",
@@ -33,21 +45,15 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-11T04:32:33Z",
         "url": "https://finance.yahoo.com/real-estate/articles/marriott-international-mar-maps-2027-043233060.html"
-      },
-      {
-        "titulo": "Travel Stocks Are Cashing In on the Gift of Experiences",
-        "fuente": "Barrons.com",
-        "fecha": "2026-12-10T19:06:00Z",
-        "url": "https://www.barrons.com/articles/travel-stocks-holiday-spending-experiences-a229d1cb?siteid=yhoof2&yptr=yahoo"
-      },
-      {
-        "titulo": "Why Is Everybody Paying A Premium For Marriott Stock?",
-        "fuente": "Trefis",
-        "fecha": "2026-12-10T12:13:50Z",
-        "url": "https://www.trefis.com/stock/mar/articles/633531/why-is-everybody-paying-a-premium-for-marriott-stock/2026-12-10"
       }
     ],
     "HLT": [
+      {
+        "titulo": "Nasdaq-100 Rebalancing: What QQQ ETF Investors Should Know",
+        "fuente": "Zacks",
+        "fecha": "2026-12-15T12:00:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-rebalancing-qqq-etf-120000022.html"
+      },
       {
         "titulo": "Anthropic, GM, and Hilton stocks set to join the Nasdaq-100 next week, while CoreWeave will get booted",
         "fuente": "Yahoo Finance",
@@ -71,12 +77,6 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-13T11:07:44Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/hilton-hlt-stock-could-46-110744530.html"
-      },
-      {
-        "titulo": "Hilton Worldwide Holdings (HLT) Could Be 1% Undervalued As Signia Indianapolis Opens",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-12-13T09:07:09Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/hilton-worldwide-holdings-hlt-could-090709385.html"
       }
     ],
     "H": [
@@ -145,6 +145,12 @@
     ],
     "AC.PA": [
       {
+        "titulo": "Accor consolidates social media and care operations on Emplifi platform",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-15T08:54:56Z",
+        "url": "https://www.hotelmanagement-network.com/news/accor-emplifi-platform/"
+      },
+      {
         "titulo": "Accor (ENXTPA:AC) Stock May Be 39% Undervalued After Buyback Launch",
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-11T07:12:27Z",
@@ -167,12 +173,6 @@
         "fuente": "Hotel Management Network",
         "fecha": "2026-12-09T11:07:04Z",
         "url": "https://www.hotelmanagement-network.com/news/accor-closes-e975m-essendi-stake-sale-to-blackstone-and-colony-im/"
-      },
-      {
-        "titulo": "Hotel chains expand through partnerships and new openings",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-12-03T10:10:50Z",
-        "url": "https://www.hotelmanagement-network.com/features/hotel-chains-expand-through-partnerships-and-new-openings/"
       }
     ],
     "CHH": [
