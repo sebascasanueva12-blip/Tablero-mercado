@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T09:56:49.027455+00:00",
+  "actualizado": "2026-12-17T02:43:43.305508+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -17,37 +17,49 @@
     "RLHA.MX": [],
     "MAR": [
       {
+        "titulo": "Marriott taps execs to lead restructured tech, commercial operations",
+        "fuente": "Hotel Dive",
+        "fecha": "2026-12-16T19:18:00Z",
+        "url": "https://www.hoteldive.com/news/marriott-restructures-technology-commercial-operations-appoints-executives/886082/"
+      },
+      {
+        "titulo": "Carnival Gears Up for Q4 Earnings: Strong Bookings vs. Cost Pressures",
+        "fuente": "Zacks",
+        "fecha": "2026-12-16T14:33:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-gears-q4-earnings-strong-143300350.html"
+      },
+      {
+        "titulo": "XLY ETF: How Much Rides On Amazon And Tesla?",
+        "fuente": "Trefis",
+        "fecha": "2026-12-16T13:11:22Z",
+        "url": "https://www.trefis.com/stock/xly/articles/635364/xly-etf-how-much-rides-on-amazon-and-tesla/2026-12-16"
+      },
+      {
+        "titulo": "Marcus Hotels & Resorts acquires Marriott hotel in Southern California",
+        "fuente": "Hotel Dive",
+        "fecha": "2026-12-16T04:10:21Z",
+        "url": "https://www.hoteldive.com/news/marcus-hotels-resorts-acquires-hotel-paseo-california/885996/"
+      },
+      {
         "titulo": "Dow Jones Credit Card Giant Visa, GE Aerospace In Or Near Buy Zones",
         "fuente": "Investor's Business Daily",
         "fecha": "2026-12-15T17:10:25Z",
         "url": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-visa-stock-v-new-buy-point/?src=A00220&yptr=yahoo"
-      },
-      {
-        "titulo": "Marcus Hotels and PGSA to acquire Hotel Paseo in California",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-12-15T09:24:20Z",
-        "url": "https://www.hotelmanagement-network.com/news/marcus-hotels-and-pgsa-to-acquire-hotel-paseo-in-california/"
-      },
-      {
-        "titulo": "Marriott International invests in Oyo parent Prism’s IPO – report",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-12-14T09:02:58Z",
-        "url": "https://www.hotelmanagement-network.com/news/marriott-invests-oyo-parent-prism/"
-      },
-      {
-        "titulo": "3 Dividend Stocks That Collect Hotel Revenue Without Owning Most of the Hotels",
-        "fuente": "24/7 Wall St.",
-        "fecha": "2026-12-13T13:07:10Z",
-        "url": "https://247wallst.com/investing/2026/12/13/3-dividend-stocks-that-collect-hotel-revenue-without-owning-most-of-the-hotels/"
-      },
-      {
-        "titulo": "Marriott International (MAR) Maps Out 2027 Luxury Openings Across The Caribbean And Latin America",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-12-11T04:32:33Z",
-        "url": "https://finance.yahoo.com/real-estate/articles/marriott-international-mar-maps-2027-043233060.html"
       }
     ],
     "HLT": [
+      {
+        "titulo": "QQQ Holders Start Owning Anthropic on Dec. 21, After the Stock Already Ran 62.2% Above Its $83 IPO Price",
+        "fuente": "24/7 Wall St.",
+        "fecha": "2026-12-16T20:33:35Z",
+        "url": "https://247wallst.com/investing/etf/2026/12/16/qqq-holders-start-owning-anthropic-on-dec-21-after-the-stock-already-ran-62-2-above-its-83-ipo-price/"
+      },
+      {
+        "titulo": "Carnival Gears Up for Q4 Earnings: Strong Bookings vs. Cost Pressures",
+        "fuente": "Zacks",
+        "fecha": "2026-12-16T14:33:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-gears-q4-earnings-strong-143300350.html"
+      },
       {
         "titulo": "Nasdaq-100 Rebalancing: What QQQ ETF Investors Should Know",
         "fuente": "Zacks",
@@ -65,18 +77,6 @@
         "fuente": "Stocktwits",
         "fecha": "2026-12-14T05:40:56Z",
         "url": "https://stocktwits.com/news-articles/markets/equity/nbis-remains-only-neocloud-in-nasdaq-100-after-core-weave-booted-out-in-rebalancing/cN5vlddR9CL"
-      },
-      {
-        "titulo": "3 Dividend Stocks That Collect Hotel Revenue Without Owning Most of the Hotels",
-        "fuente": "24/7 Wall St.",
-        "fecha": "2026-12-13T13:07:10Z",
-        "url": "https://247wallst.com/investing/2026/12/13/3-dividend-stocks-that-collect-hotel-revenue-without-owning-most-of-the-hotels/"
-      },
-      {
-        "titulo": "Hilton (HLT) Stock Could Be 46% Above Fair Value On Signia Debut",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-12-13T11:07:44Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/hilton-hlt-stock-could-46-110744530.html"
       }
     ],
     "H": [

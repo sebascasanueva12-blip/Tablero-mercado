@@ -527,7 +527,7 @@
   {
     "ticker": "HCITY.MX",
     "semana": "2026-12-14",
-    "cierre": 5.88
+    "cierre": 5.98
   },
   {
     "ticker": "FINN13.MX",
@@ -792,7 +792,7 @@
   {
     "ticker": "FINN13.MX",
     "semana": "2026-12-14",
-    "cierre": 4.67
+    "cierre": 4.7
   },
   {
     "ticker": "CIDMEGA.MX",
@@ -1887,12 +1887,12 @@
   {
     "ticker": "MAR",
     "semana": "2026-01-26",
-    "cierre": 312.8979
+    "cierre": 312.8978
   },
   {
     "ticker": "MAR",
     "semana": "2026-02-02",
-    "cierre": 330.7011
+    "cierre": 330.7012
   },
   {
     "ticker": "MAR",
@@ -1942,7 +1942,7 @@
   {
     "ticker": "MAR",
     "semana": "2026-04-13",
-    "cierre": 375.7754
+    "cierre": 375.7753
   },
   {
     "ticker": "MAR",
@@ -2117,22 +2117,22 @@
   {
     "ticker": "MAR",
     "semana": "2026-12-14",
-    "cierre": 398.01
+    "cierre": 395.77
   },
   {
     "ticker": "HLT",
     "semana": "2025-12-15",
-    "cierre": 291.7247
+    "cierre": 291.7248
   },
   {
     "ticker": "HLT",
     "semana": "2025-12-22",
-    "cierre": 292.9525
+    "cierre": 292.9526
   },
   {
     "ticker": "HLT",
     "semana": "2025-12-29",
-    "cierre": 292.4535
+    "cierre": 292.4534
   },
   {
     "ticker": "HLT",
@@ -2207,7 +2207,7 @@
   {
     "ticker": "HLT",
     "semana": "2026-04-13",
-    "cierre": 340.5778
+    "cierre": 340.5779
   },
   {
     "ticker": "HLT",
@@ -2382,7 +2382,7 @@
   {
     "ticker": "HLT",
     "semana": "2026-12-14",
-    "cierre": 351.64
+    "cierre": 350.29
   },
   {
     "ticker": "H",
@@ -2467,7 +2467,7 @@
   {
     "ticker": "H",
     "semana": "2026-04-06",
-    "cierre": 154.8657
+    "cierre": 154.8656
   },
   {
     "ticker": "H",
@@ -2647,7 +2647,7 @@
   {
     "ticker": "H",
     "semana": "2026-12-14",
-    "cierre": 182.95
+    "cierre": 181.27
   },
   {
     "ticker": "IHG",
@@ -2912,7 +2912,7 @@
   {
     "ticker": "IHG",
     "semana": "2026-12-14",
-    "cierre": 173.72
+    "cierre": 172.87
   },
   {
     "ticker": "AC.PA",
@@ -3177,7 +3177,7 @@
   {
     "ticker": "AC.PA",
     "semana": "2026-12-14",
-    "cierre": 49.66
+    "cierre": 49.7
   },
   {
     "ticker": "CHH",
@@ -3442,7 +3442,7 @@
   {
     "ticker": "CHH",
     "semana": "2026-12-14",
-    "cierre": 114.85
+    "cierre": 115.13
   },
   {
     "ticker": "EURUSD=X",
@@ -3707,6 +3707,6 @@
   {
     "ticker": "EURUSD=X",
     "semana": "2026-12-14",
-    "cierre": 1.0724
+    "cierre": 1.0685
   }
 ]
