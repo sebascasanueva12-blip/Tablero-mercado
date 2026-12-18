@@ -262,7 +262,7 @@
   {
     "ticker": "POSADASA.MX",
     "semana": "2026-12-14",
-    "cierre": 26.0
+    "cierre": 28.3
   },
   {
     "ticker": "HCITY.MX",
@@ -527,7 +527,7 @@
   {
     "ticker": "HCITY.MX",
     "semana": "2026-12-14",
-    "cierre": 5.98
+    "cierre": 5.9
   },
   {
     "ticker": "FINN13.MX",
@@ -1322,7 +1322,7 @@
   {
     "ticker": "HOTEL.MX",
     "semana": "2026-12-14",
-    "cierre": 4.7
+    "cierre": 4.56
   },
   {
     "ticker": "FIHO12.MX",
@@ -1587,7 +1587,7 @@
   {
     "ticker": "FIHO12.MX",
     "semana": "2026-12-14",
-    "cierre": 7.5
+    "cierre": 7.51
   },
   {
     "ticker": "RLHA.MX",
@@ -1887,7 +1887,7 @@
   {
     "ticker": "MAR",
     "semana": "2026-01-26",
-    "cierre": 312.8978
+    "cierre": 312.8979
   },
   {
     "ticker": "MAR",
@@ -1902,7 +1902,7 @@
   {
     "ticker": "MAR",
     "semana": "2026-02-16",
-    "cierre": 345.2793
+    "cierre": 345.2792
   },
   {
     "ticker": "MAR",
@@ -1927,7 +1927,7 @@
   {
     "ticker": "MAR",
     "semana": "2026-03-23",
-    "cierre": 315.7297
+    "cierre": 315.7296
   },
   {
     "ticker": "MAR",
@@ -1942,7 +1942,7 @@
   {
     "ticker": "MAR",
     "semana": "2026-04-13",
-    "cierre": 375.7753
+    "cierre": 375.7754
   },
   {
     "ticker": "MAR",
@@ -1952,7 +1952,7 @@
   {
     "ticker": "MAR",
     "semana": "2026-04-27",
-    "cierre": 352.9462
+    "cierre": 352.9463
   },
   {
     "ticker": "MAR",
@@ -2017,7 +2017,7 @@
   {
     "ticker": "MAR",
     "semana": "2026-07-27",
-    "cierre": 371.4361
+    "cierre": 371.4362
   },
   {
     "ticker": "MAR",
@@ -2117,7 +2117,7 @@
   {
     "ticker": "MAR",
     "semana": "2026-12-14",
-    "cierre": 395.77
+    "cierre": 398.22
   },
   {
     "ticker": "HLT",
@@ -2127,7 +2127,7 @@
   {
     "ticker": "HLT",
     "semana": "2025-12-22",
-    "cierre": 292.9526
+    "cierre": 292.9525
   },
   {
     "ticker": "HLT",
@@ -2142,7 +2142,7 @@
   {
     "ticker": "HLT",
     "semana": "2026-01-12",
-    "cierre": 300.3093
+    "cierre": 300.3094
   },
   {
     "ticker": "HLT",
@@ -2157,7 +2157,7 @@
   {
     "ticker": "HLT",
     "semana": "2026-02-02",
-    "cierre": 313.815
+    "cierre": 313.8149
   },
   {
     "ticker": "HLT",
@@ -2207,7 +2207,7 @@
   {
     "ticker": "HLT",
     "semana": "2026-04-13",
-    "cierre": 340.5779
+    "cierre": 340.5778
   },
   {
     "ticker": "HLT",
@@ -2382,7 +2382,7 @@
   {
     "ticker": "HLT",
     "semana": "2026-12-14",
-    "cierre": 350.29
+    "cierre": 350.51
   },
   {
     "ticker": "H",
@@ -2467,7 +2467,7 @@
   {
     "ticker": "H",
     "semana": "2026-04-06",
-    "cierre": 154.8656
+    "cierre": 154.8657
   },
   {
     "ticker": "H",
@@ -2647,7 +2647,7 @@
   {
     "ticker": "H",
     "semana": "2026-12-14",
-    "cierre": 181.27
+    "cierre": 184.97
   },
   {
     "ticker": "IHG",
@@ -2912,7 +2912,7 @@
   {
     "ticker": "IHG",
     "semana": "2026-12-14",
-    "cierre": 172.87
+    "cierre": 173.04
   },
   {
     "ticker": "AC.PA",
@@ -3177,7 +3177,7 @@
   {
     "ticker": "AC.PA",
     "semana": "2026-12-14",
-    "cierre": 49.7
+    "cierre": 49.56
   },
   {
     "ticker": "CHH",
@@ -3442,7 +3442,7 @@
   {
     "ticker": "CHH",
     "semana": "2026-12-14",
-    "cierre": 115.13
+    "cierre": 115.77
   },
   {
     "ticker": "EURUSD=X",
@@ -3707,6 +3707,6 @@
   {
     "ticker": "EURUSD=X",
     "semana": "2026-12-14",
-    "cierre": 1.0685
+    "cierre": 1.0739
   }
 ]

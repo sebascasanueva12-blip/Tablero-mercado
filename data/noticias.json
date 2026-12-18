@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T02:43:43.305508+00:00",
+  "actualizado": "2026-12-18T01:40:59.808573+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -17,37 +17,43 @@
     "RLHA.MX": [],
     "MAR": [
       {
-        "titulo": "Marriott taps execs to lead restructured tech, commercial operations",
-        "fuente": "Hotel Dive",
-        "fecha": "2026-12-16T19:18:00Z",
-        "url": "https://www.hoteldive.com/news/marriott-restructures-technology-commercial-operations-appoints-executives/886082/"
+        "titulo": "Did Leadership Reshuffle Just Shift Marriott's (MAR) Investment Narrative?",
+        "fuente": "Simply Wall St.",
+        "fecha": "2026-12-17T23:19:14Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/did-leadership-reshuffle-just-shift-231914011.html"
       },
       {
-        "titulo": "Carnival Gears Up for Q4 Earnings: Strong Bookings vs. Cost Pressures",
+        "titulo": "NYC's Amazon bill could do more harm than good, fmr. Instacart president explains",
+        "fuente": "Yahoo Finance Video",
+        "fecha": "2026-12-17T17:52:44Z",
+        "url": "https://finance.yahoo.com/video/nycs-amazon-bill-could-do-more-harm-than-good-fmr-instacart-president-explains-175244747.html"
+      },
+      {
+        "titulo": "3 Reasons Why Growth Investors Shouldn't Overlook Marriott (MAR)",
         "fuente": "Zacks",
-        "fecha": "2026-12-16T14:33:00Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-gears-q4-earnings-strong-143300350.html"
+        "fecha": "2026-12-17T16:45:02Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-why-growth-investors-164502307.html"
       },
       {
-        "titulo": "XLY ETF: How Much Rides On Amazon And Tesla?",
-        "fuente": "Trefis",
-        "fecha": "2026-12-16T13:11:22Z",
-        "url": "https://www.trefis.com/stock/xly/articles/635364/xly-etf-how-much-rides-on-amazon-and-tesla/2026-12-16"
+        "titulo": "American Express vs. PayPal: Which Stock Is a Better Buy for 2027?",
+        "fuente": "Motley Fool",
+        "fecha": "2026-12-17T15:37:02Z",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/17/american-express-vs-paypal-which-stock-is-a-better-buy-for-2027/"
       },
       {
-        "titulo": "Marcus Hotels & Resorts acquires Marriott hotel in Southern California",
-        "fuente": "Hotel Dive",
-        "fecha": "2026-12-16T04:10:21Z",
-        "url": "https://www.hoteldive.com/news/marcus-hotels-resorts-acquires-hotel-paseo-california/885996/"
-      },
-      {
-        "titulo": "Dow Jones Credit Card Giant Visa, GE Aerospace In Or Near Buy Zones",
-        "fuente": "Investor's Business Daily",
-        "fecha": "2026-12-15T17:10:25Z",
-        "url": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-visa-stock-v-new-buy-point/?src=A00220&yptr=yahoo"
+        "titulo": "Marriott (MAR) Stock Could Be Above Fair Value As Leadership Reshuffle Unfolds",
+        "fuente": "Simply Wall St.",
+        "fecha": "2026-12-17T14:10:05Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-mar-stock-could-above-141005177.html"
       }
     ],
     "HLT": [
+      {
+        "titulo": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
+        "fuente": "Investor's Business Daily",
+        "fecha": "2026-12-17T22:50:00Z",
+        "url": "https://www.investors.com/news/sp-500-nasdaq-anthropic-coreweave-cheniere-energy-roivant/?src=A00220&yptr=yahoo"
+      },
       {
         "titulo": "QQQ Holders Start Owning Anthropic on Dec. 21, After the Stock Already Ran 62.2% Above Its $83 IPO Price",
         "fuente": "24/7 Wall St.",
@@ -71,15 +77,15 @@
         "fuente": "Yahoo Finance",
         "fecha": "2026-12-14T17:07:24Z",
         "url": "https://finance.yahoo.com/markets/article/anthropic-gm-and-hilton-stocks-set-to-join-the-nasdaq-100-next-week-while-coreweave-will-get-booted-170724636.html"
-      },
-      {
-        "titulo": "NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing",
-        "fuente": "Stocktwits",
-        "fecha": "2026-12-14T05:40:56Z",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nbis-remains-only-neocloud-in-nasdaq-100-after-core-weave-booted-out-in-rebalancing/cN5vlddR9CL"
       }
     ],
     "H": [
+      {
+        "titulo": "New York Investor Emerges as the New King of San Francisco Hotels",
+        "fuente": "The Wall Street Journal",
+        "fecha": "2026-12-17T16:00:00Z",
+        "url": "https://www.wsj.com/real-estate/commercial/new-york-investor-emerges-as-the-new-king-of-san-francisco-hotels-a8a1ff8d?siteid=yhoof2&yptr=yahoo"
+      },
       {
         "titulo": "Travel Stocks Are Cashing In on the Gift of Experiences",
         "fuente": "Barrons.com",
@@ -103,15 +109,21 @@
         "fuente": "Hotel Management Network",
         "fecha": "2026-12-09T08:36:01Z",
         "url": "https://www.hotelmanagement-network.com/news/hyatt-unscripted-brand-three-mexican-resort/"
-      },
-      {
-        "titulo": "Hyatt Regency Orlando undergoes $72M renovation",
-        "fuente": "Hotel Dive",
-        "fecha": "2026-12-07T14:13:44Z",
-        "url": "https://www.hoteldive.com/news/hyatt-regency-orlando-renovation/876485/"
       }
     ],
     "IHG": [
+      {
+        "titulo": "CarMax’s Bet on More Affordable Used Cars Fuels the Stock’s Best Year Since 2009",
+        "fuente": "Barrons.com",
+        "fecha": "2026-12-17T16:20:00Z",
+        "url": "https://www.barrons.com/articles/carmax-earnings-stock-price-75346681?siteid=yhoof2&yptr=yahoo"
+      },
+      {
+        "titulo": "IHG expands France portfolio with six new hotel signings",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-17T09:23:33Z",
+        "url": "https://www.hotelmanagement-network.com/news/ihg-expands-france-portfolio-with-six-new-hotel-signings/"
+      },
       {
         "titulo": "Atwell expands Greater China presence with Hangzhou opening",
         "fuente": "Hotel Management Network",
@@ -129,21 +141,15 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-10T15:13:50Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-hotels-group-lse-ihg-151350716.html"
-      },
-      {
-        "titulo": "What Is InterContinental Hotels Group (LSE:IHG) Doing With Its First Giza Hotel?",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-12-10T13:12:43Z",
-        "url": "https://finance.yahoo.com/real-estate/articles/intercontinental-hotels-group-lse-ihg-131243716.html"
-      },
-      {
-        "titulo": "IHG signs deal to bring InterContinental brand to Indonesia’s Yogyakarta",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-12-10T11:15:17Z",
-        "url": "https://www.hotelmanagement-network.com/news/ihg-signs-deal-to-bring-intercontinental-brand-to-indonesias-yogyakarta/"
       }
     ],
     "AC.PA": [
+      {
+        "titulo": "Accor to add Myconian Ambassador to Emblems Collection in Greece",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-17T11:11:46Z",
+        "url": "https://www.hotelmanagement-network.com/news/accor-to-add-myconian-ambassador-to-emblems-collection-in-greece/"
+      },
       {
         "titulo": "Accor consolidates social media and care operations on Emplifi platform",
         "fuente": "Hotel Management Network",
@@ -167,12 +173,6 @@
         "fuente": "Hotel Dive",
         "fecha": "2026-12-10T21:17:53Z",
         "url": "https://www.hoteldive.com/news/accor-appoints-deputy-chief-executive-officers/877027/"
-      },
-      {
-        "titulo": "Accor closes €975m Essendi stake sale to Blackstone and Colony IM",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-12-09T11:07:04Z",
-        "url": "https://www.hotelmanagement-network.com/news/accor-closes-e975m-essendi-stake-sale-to-blackstone-and-colony-im/"
       }
     ],
     "CHH": [
