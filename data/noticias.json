@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T01:40:59.808573+00:00",
+  "actualizado": "2026-12-19T01:34:40.884245+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -17,41 +17,53 @@
     "RLHA.MX": [],
     "MAR": [
       {
+        "titulo": "Marriott sells Sheraton Grand it was forced to buy for $500M",
+        "fuente": "The Real Deal",
+        "fecha": "2026-12-18T16:27:44Z",
+        "url": "https://finance.yahoo.com/real-estate/articles/marriott-sells-sheraton-grand-forced-162744111.html"
+      },
+      {
+        "titulo": "Is the stock market rally a trap for investors? Is the Nike turnaround an illusion?",
+        "fuente": "Yahoo Finance Video",
+        "fecha": "2026-12-18T15:08:40Z",
+        "url": "https://finance.yahoo.com/video/is-the-stock-market-rally-a-trap-for-investors-is-the-nike-turnaround-an-illusion-150840763.html"
+      },
+      {
+        "titulo": "3 Hotel Stocks to Watch as Business and Leisure Demand Shift in 2027",
+        "fuente": "Zacks",
+        "fecha": "2026-12-18T13:35:00Z",
+        "url": "https://finance.yahoo.com/real-estate/articles/3-hotel-stocks-watch-business-133500041.html"
+      },
+      {
+        "titulo": "Lodging Lowdown: Aimbridge promotes Mike Miller to CFO, Driftwood Hospitality Management adds 4 hotels",
+        "fuente": "Hotel Dive",
+        "fecha": "2026-12-18T05:14:12Z",
+        "url": "https://www.hoteldive.com/news/aimbridge-promotes-mike-miller-to-cfo/886277/"
+      },
+      {
         "titulo": "Did Leadership Reshuffle Just Shift Marriott's (MAR) Investment Narrative?",
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-17T23:19:14Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/did-leadership-reshuffle-just-shift-231914011.html"
-      },
-      {
-        "titulo": "NYC's Amazon bill could do more harm than good, fmr. Instacart president explains",
-        "fuente": "Yahoo Finance Video",
-        "fecha": "2026-12-17T17:52:44Z",
-        "url": "https://finance.yahoo.com/video/nycs-amazon-bill-could-do-more-harm-than-good-fmr-instacart-president-explains-175244747.html"
-      },
-      {
-        "titulo": "3 Reasons Why Growth Investors Shouldn't Overlook Marriott (MAR)",
-        "fuente": "Zacks",
-        "fecha": "2026-12-17T16:45:02Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-why-growth-investors-164502307.html"
-      },
-      {
-        "titulo": "American Express vs. PayPal: Which Stock Is a Better Buy for 2027?",
-        "fuente": "Motley Fool",
-        "fecha": "2026-12-17T15:37:02Z",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/17/american-express-vs-paypal-which-stock-is-a-better-buy-for-2027/"
-      },
-      {
-        "titulo": "Marriott (MAR) Stock Could Be Above Fair Value As Leadership Reshuffle Unfolds",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-12-17T14:10:05Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-mar-stock-could-above-141005177.html"
       }
     ],
     "HLT": [
       {
-        "titulo": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
+        "titulo": "What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100",
         "fuente": "Investor's Business Daily",
-        "fecha": "2026-12-17T22:50:00Z",
+        "fecha": "2026-12-18T21:56:20Z",
+        "url": "https://www.investors.com/news/anthropic-nasdaq-hilton-gm-general-motors-sp-500-cheniere-kimberly-clark/?src=A00220&yptr=yahoo"
+      },
+      {
+        "titulo": "Anthropic Eyes Another Record High, Nears Bullish Targets",
+        "fuente": "Barrons.com",
+        "fecha": "2026-12-18T19:04:37Z",
+        "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121826/card/anthropic-eyes-another-record-high-nears-bullish-targets-Tjf6PEvemKHy4UBHwUh0?siteid=yhoof2&yptr=yahoo"
+      },
+      {
+        "titulo": "For Friday: Triple Witching Volume, Anthropic Moves Onto Nasdaq-100",
+        "fuente": "Investor's Business Daily",
+        "fecha": "2026-12-18T14:52:44Z",
         "url": "https://www.investors.com/news/sp-500-nasdaq-anthropic-coreweave-cheniere-energy-roivant/?src=A00220&yptr=yahoo"
       },
       {
@@ -65,21 +77,21 @@
         "fuente": "Zacks",
         "fecha": "2026-12-16T14:33:00Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-gears-q4-earnings-strong-143300350.html"
-      },
-      {
-        "titulo": "Nasdaq-100 Rebalancing: What QQQ ETF Investors Should Know",
-        "fuente": "Zacks",
-        "fecha": "2026-12-15T12:00:00Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-rebalancing-qqq-etf-120000022.html"
-      },
-      {
-        "titulo": "Anthropic, GM, and Hilton stocks set to join the Nasdaq-100 next week, while CoreWeave will get booted",
-        "fuente": "Yahoo Finance",
-        "fecha": "2026-12-14T17:07:24Z",
-        "url": "https://finance.yahoo.com/markets/article/anthropic-gm-and-hilton-stocks-set-to-join-the-nasdaq-100-next-week-while-coreweave-will-get-booted-170724636.html"
       }
     ],
     "H": [
+      {
+        "titulo": "3 Hotel Stocks to Watch as Business and Leisure Demand Shift in 2027",
+        "fuente": "Zacks",
+        "fecha": "2026-12-18T13:35:00Z",
+        "url": "https://finance.yahoo.com/real-estate/articles/3-hotel-stocks-watch-business-133500041.html"
+      },
+      {
+        "titulo": "Hyatt (H) Stock Could Be A Bargain At Today’s Price",
+        "fuente": "Simply Wall St.",
+        "fecha": "2026-12-18T06:13:35Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/hyatt-h-stock-could-bargain-061335727.html"
+      },
       {
         "titulo": "New York Investor Emerges as the New King of San Francisco Hotels",
         "fuente": "The Wall Street Journal",
@@ -97,18 +109,6 @@
         "fuente": "Investing.com",
         "fecha": "2026-12-10T17:01:35Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-americas-top-picks-10-170135219.html"
-      },
-      {
-        "titulo": "This is Mizuho’s top lodging stock pick after management meet",
-        "fuente": "Investing.com",
-        "fecha": "2026-12-10T14:58:16Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-top-lodging-stock-pick-145816612.html"
-      },
-      {
-        "titulo": "Hyatt signs deals to add three Mexican resorts under Unscripted brand",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-12-09T08:36:01Z",
-        "url": "https://www.hotelmanagement-network.com/news/hyatt-unscripted-brand-three-mexican-resort/"
       }
     ],
     "IHG": [
