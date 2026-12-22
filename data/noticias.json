@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T01:34:40.884245+00:00",
+  "actualizado": "2026-12-22T03:28:23.732561+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -17,54 +17,42 @@
     "RLHA.MX": [],
     "MAR": [
       {
-        "titulo": "Marriott sells Sheraton Grand it was forced to buy for $500M",
-        "fuente": "The Real Deal",
-        "fecha": "2026-12-18T16:27:44Z",
-        "url": "https://finance.yahoo.com/real-estate/articles/marriott-sells-sheraton-grand-forced-162744111.html"
-      },
-      {
-        "titulo": "Is the stock market rally a trap for investors? Is the Nike turnaround an illusion?",
-        "fuente": "Yahoo Finance Video",
-        "fecha": "2026-12-18T15:08:40Z",
-        "url": "https://finance.yahoo.com/video/is-the-stock-market-rally-a-trap-for-investors-is-the-nike-turnaround-an-illusion-150840763.html"
-      },
-      {
-        "titulo": "3 Hotel Stocks to Watch as Business and Leisure Demand Shift in 2027",
-        "fuente": "Zacks",
-        "fecha": "2026-12-18T13:35:00Z",
-        "url": "https://finance.yahoo.com/real-estate/articles/3-hotel-stocks-watch-business-133500041.html"
-      },
-      {
-        "titulo": "Lodging Lowdown: Aimbridge promotes Mike Miller to CFO, Driftwood Hospitality Management adds 4 hotels",
-        "fuente": "Hotel Dive",
-        "fecha": "2026-12-18T05:14:12Z",
-        "url": "https://www.hoteldive.com/news/aimbridge-promotes-mike-miller-to-cfo/886277/"
-      },
-      {
-        "titulo": "Did Leadership Reshuffle Just Shift Marriott's (MAR) Investment Narrative?",
+        "titulo": "What Is Marriott International (MAR) Signaling With Its Cartagena And Chicago Deals?",
         "fuente": "Simply Wall St.",
-        "fecha": "2026-12-17T23:19:14Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/did-leadership-reshuffle-just-shift-231914011.html"
+        "fecha": "2026-12-21T15:08:26Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-international-mar-signaling-cartagena-150826136.html"
+      },
+      {
+        "titulo": "Marriott and Hoteles Estelar agree on Cartagena hotel conversion",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-21T14:42:55Z",
+        "url": "https://www.hotelmanagement-network.com/news/marriott-and-hoteles-estelar-agree-on-cartagena-hotel-conversion/"
+      },
+      {
+        "titulo": "Gencom acquires Sheraton Grand Chicago Riverwalk",
+        "fuente": "Hotel Dive",
+        "fecha": "2026-12-21T14:40:00Z",
+        "url": "https://www.hoteldive.com/news/gencom-acquires-sheraton-grand-chicago-riverwalk/886397/"
+      },
+      {
+        "titulo": "Implied Volatility Surging for Marriott International Stock Options",
+        "fuente": "Zacks",
+        "fecha": "2026-12-21T12:48:00Z",
+        "url": "https://finance.yahoo.com/markets/options/articles/implied-volatility-surging-marriott-international-124800866.html"
+      },
+      {
+        "titulo": "3 Travel Stocks for 2027 as Household Budgets Face New Spending Tests",
+        "fuente": "Zacks",
+        "fecha": "2026-12-21T12:11:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-travel-stocks-2027-household-121100269.html"
       }
     ],
     "HLT": [
       {
-        "titulo": "What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100",
-        "fuente": "Investor's Business Daily",
-        "fecha": "2026-12-18T21:56:20Z",
-        "url": "https://www.investors.com/news/anthropic-nasdaq-hilton-gm-general-motors-sp-500-cheniere-kimberly-clark/?src=A00220&yptr=yahoo"
-      },
-      {
-        "titulo": "Anthropic Eyes Another Record High, Nears Bullish Targets",
-        "fuente": "Barrons.com",
-        "fecha": "2026-12-18T19:04:37Z",
-        "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121826/card/anthropic-eyes-another-record-high-nears-bullish-targets-Tjf6PEvemKHy4UBHwUh0?siteid=yhoof2&yptr=yahoo"
-      },
-      {
-        "titulo": "For Friday: Triple Witching Volume, Anthropic Moves Onto Nasdaq-100",
-        "fuente": "Investor's Business Daily",
-        "fecha": "2026-12-18T14:52:44Z",
-        "url": "https://www.investors.com/news/sp-500-nasdaq-anthropic-coreweave-cheniere-energy-roivant/?src=A00220&yptr=yahoo"
+        "titulo": "GM Rallies On Nasdaq-100 Inclusion For Best Day Since January As ANT Stock Slides",
+        "fuente": "Stocktwits",
+        "fecha": "2026-12-21T22:22:42Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/gm-rallies-on-nasdaq-100-inclusion-for-best-day-since-january-as-ant-stock-slides/cNdQVxRRaEk"
       },
       {
         "titulo": "QQQ Holders Start Owning Anthropic on Dec. 21, After the Stock Already Ran 62.2% Above Its $83 IPO Price",
@@ -77,9 +65,27 @@
         "fuente": "Zacks",
         "fecha": "2026-12-16T14:33:00Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-gears-q4-earnings-strong-143300350.html"
+      },
+      {
+        "titulo": "Nasdaq-100 Rebalancing: What QQQ ETF Investors Should Know",
+        "fuente": "Zacks",
+        "fecha": "2026-12-15T12:00:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-rebalancing-qqq-etf-120000022.html"
+      },
+      {
+        "titulo": "Anthropic, GM, and Hilton stocks set to join the Nasdaq-100 next week, while CoreWeave will get booted",
+        "fuente": "Yahoo Finance",
+        "fecha": "2026-12-14T17:07:24Z",
+        "url": "https://finance.yahoo.com/markets/article/anthropic-gm-and-hilton-stocks-set-to-join-the-nasdaq-100-next-week-while-coreweave-will-get-booted-170724636.html"
       }
     ],
     "H": [
+      {
+        "titulo": "The Zacks Analyst Blog Highlights Marriott International, Hyatt Hotels and Wyndham Hotels & Resorts",
+        "fuente": "Zacks",
+        "fecha": "2026-12-21T09:46:00Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-marriott-094600814.html"
+      },
       {
         "titulo": "3 Hotel Stocks to Watch as Business and Leisure Demand Shift in 2027",
         "fuente": "Zacks",
@@ -91,12 +97,6 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-18T06:13:35Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/hyatt-h-stock-could-bargain-061335727.html"
-      },
-      {
-        "titulo": "New York Investor Emerges as the New King of San Francisco Hotels",
-        "fuente": "The Wall Street Journal",
-        "fecha": "2026-12-17T16:00:00Z",
-        "url": "https://www.wsj.com/real-estate/commercial/new-york-investor-emerges-as-the-new-king-of-san-francisco-hotels-a8a1ff8d?siteid=yhoof2&yptr=yahoo"
       },
       {
         "titulo": "Travel Stocks Are Cashing In on the Gift of Experiences",
@@ -112,12 +112,6 @@
       }
     ],
     "IHG": [
-      {
-        "titulo": "CarMax’s Bet on More Affordable Used Cars Fuels the Stock’s Best Year Since 2009",
-        "fuente": "Barrons.com",
-        "fecha": "2026-12-17T16:20:00Z",
-        "url": "https://www.barrons.com/articles/carmax-earnings-stock-price-75346681?siteid=yhoof2&yptr=yahoo"
-      },
       {
         "titulo": "IHG expands France portfolio with six new hotel signings",
         "fuente": "Hotel Management Network",
@@ -141,9 +135,21 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-10T15:13:50Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-hotels-group-lse-ihg-151350716.html"
+      },
+      {
+        "titulo": "What Is InterContinental Hotels Group (LSE:IHG) Doing With Its First Giza Hotel?",
+        "fuente": "Simply Wall St.",
+        "fecha": "2026-12-10T13:12:43Z",
+        "url": "https://finance.yahoo.com/real-estate/articles/intercontinental-hotels-group-lse-ihg-131243716.html"
       }
     ],
     "AC.PA": [
+      {
+        "titulo": "Accor opens 243-room ibis Styles hotel in Johor Bahru, Malaysia",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-21T11:24:30Z",
+        "url": "https://www.hotelmanagement-network.com/news/accor-opens-243-room-ibis-styles-hotel-in-johor-bahru-malaysia/"
+      },
       {
         "titulo": "Accor to add Myconian Ambassador to Emblems Collection in Greece",
         "fuente": "Hotel Management Network",
@@ -167,15 +173,15 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-11T02:17:34Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/accor-enxtpa-ac-completes-975-021734502.html"
-      },
-      {
-        "titulo": "Accor taps 3 deputy CEOs as it prepares for Bazin’s departure",
-        "fuente": "Hotel Dive",
-        "fecha": "2026-12-10T21:17:53Z",
-        "url": "https://www.hoteldive.com/news/accor-appoints-deputy-chief-executive-officers/877027/"
       }
     ],
     "CHH": [
+      {
+        "titulo": "Home for the Holidays: 3 Stocks That Could Benefit From Holiday Road Trips",
+        "fuente": "MarketBeat",
+        "fecha": "2026-12-21T12:35:00Z",
+        "url": "https://www.marketbeat.com/articles/home-for-the-holidays-3-stocks-that-could-benefit-from-holiday-road-trips/?utm_source=yahoofinance&utm_medium=yahoofinance"
+      },
       {
         "titulo": "3 Dividend Stocks That Collect Hotel Revenue Without Owning Most of the Hotels",
         "fuente": "24/7 Wall St.",
@@ -199,12 +205,6 @@
         "fuente": "Zacks",
         "fecha": "2026-12-01T12:53:00Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-vacations-surges-89-ytd-125300854.html"
-      },
-      {
-        "titulo": "Could Live Event Rewards Alter The Investment Case For Choice Hotels (CHH)?",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-12-01T08:09:02Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/could-live-event-rewards-alter-080902875.html"
       }
     ]
   }
