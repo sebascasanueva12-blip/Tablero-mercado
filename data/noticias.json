@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T03:28:23.732561+00:00",
+  "actualizado": "2026-12-23T02:49:38.577217+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -16,6 +16,12 @@
     "FIHO12.MX": [],
     "RLHA.MX": [],
     "MAR": [
+      {
+        "titulo": "Carnival Rose 6.5% On Bookings; Fuel Is The Risk",
+        "fuente": "Trefis",
+        "fecha": "2026-12-22T12:10:32Z",
+        "url": "https://www.trefis.com/stock/ccl/articles/636826/carnival-paid-57-more-for-fuel-and-its-stock-still-jumped-7-its-last-3-december-jumps-all/2026-12-21"
+      },
       {
         "titulo": "What Is Marriott International (MAR) Signaling With Its Cartagena And Chicago Deals?",
         "fuente": "Simply Wall St.",
@@ -39,15 +45,15 @@
         "fuente": "Zacks",
         "fecha": "2026-12-21T12:48:00Z",
         "url": "https://finance.yahoo.com/markets/options/articles/implied-volatility-surging-marriott-international-124800866.html"
-      },
-      {
-        "titulo": "3 Travel Stocks for 2027 as Household Budgets Face New Spending Tests",
-        "fuente": "Zacks",
-        "fecha": "2026-12-21T12:11:00Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-travel-stocks-2027-household-121100269.html"
       }
     ],
     "HLT": [
+      {
+        "titulo": "Gaming, Lodging Companies Entering 2027 With 'Generally Healthy' Fundamentals, Deutsche Bank Says",
+        "fuente": "MT Newswires",
+        "fecha": "2026-12-22T20:03:01Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/gaming-lodging-companies-entering-2027-200301177.html"
+      },
       {
         "titulo": "GM Rallies On Nasdaq-100 Inclusion For Best Day Since January As ANT Stock Slides",
         "fuente": "Stocktwits",
@@ -71,15 +77,21 @@
         "fuente": "Zacks",
         "fecha": "2026-12-15T12:00:00Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-rebalancing-qqq-etf-120000022.html"
-      },
-      {
-        "titulo": "Anthropic, GM, and Hilton stocks set to join the Nasdaq-100 next week, while CoreWeave will get booted",
-        "fuente": "Yahoo Finance",
-        "fecha": "2026-12-14T17:07:24Z",
-        "url": "https://finance.yahoo.com/markets/article/anthropic-gm-and-hilton-stocks-set-to-join-the-nasdaq-100-next-week-while-coreweave-will-get-booted-170724636.html"
       }
     ],
     "H": [
+      {
+        "titulo": "Gaming, Lodging Companies Entering 2027 With 'Generally Healthy' Fundamentals, Deutsche Bank Says",
+        "fuente": "MT Newswires",
+        "fecha": "2026-12-22T20:03:01Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/gaming-lodging-companies-entering-2027-200301177.html"
+      },
+      {
+        "titulo": "Hyatt opens first Grand Hyatt hotel in Mexico’s Cancun city",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-22T14:31:48Z",
+        "url": "https://www.hotelmanagement-network.com/news/hyatt-opens-first-grand-hyatt-hotel-in-mexicos-cancun-city/"
+      },
       {
         "titulo": "The Zacks Analyst Blog Highlights Marriott International, Hyatt Hotels and Wyndham Hotels & Resorts",
         "fuente": "Zacks",
@@ -97,21 +109,15 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-18T06:13:35Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/hyatt-h-stock-could-bargain-061335727.html"
-      },
-      {
-        "titulo": "Travel Stocks Are Cashing In on the Gift of Experiences",
-        "fuente": "Barrons.com",
-        "fecha": "2026-12-10T19:06:00Z",
-        "url": "https://www.barrons.com/articles/travel-stocks-holiday-spending-experiences-a229d1cb?siteid=yhoof2&yptr=yahoo"
-      },
-      {
-        "titulo": "Mizuho’s Americas top picks: 10 stocks to watch across key sectors",
-        "fuente": "Investing.com",
-        "fecha": "2026-12-10T17:01:35Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-americas-top-picks-10-170135219.html"
       }
     ],
     "IHG": [
+      {
+        "titulo": "Fund Exits InterContinental Hotels Group (IHG) Following Share Re-Rating",
+        "fuente": "Insider Monkey",
+        "fecha": "2026-12-22T15:08:59Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/fund-exits-intercontinental-hotels-group-150859976.html"
+      },
       {
         "titulo": "IHG expands France portfolio with six new hotel signings",
         "fuente": "Hotel Management Network",
@@ -135,15 +141,15 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-10T15:13:50Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-hotels-group-lse-ihg-151350716.html"
-      },
-      {
-        "titulo": "What Is InterContinental Hotels Group (LSE:IHG) Doing With Its First Giza Hotel?",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-12-10T13:12:43Z",
-        "url": "https://finance.yahoo.com/real-estate/articles/intercontinental-hotels-group-lse-ihg-131243716.html"
       }
     ],
     "AC.PA": [
+      {
+        "titulo": "Accor signs deal for first TRIBE hotel in India",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-22T11:17:48Z",
+        "url": "https://www.hotelmanagement-network.com/news/accor-signs-deal-for-first-tribe-hotel-in-india/"
+      },
       {
         "titulo": "Accor opens 243-room ibis Styles hotel in Johor Bahru, Malaysia",
         "fuente": "Hotel Management Network",
@@ -167,12 +173,6 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-11T07:12:27Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/accor-enxtpa-ac-stock-may-071227865.html"
-      },
-      {
-        "titulo": "Accor (ENXTPA:AC) Completes €975 Million Essendi Exit And Sets Up Share Buyback",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-12-11T02:17:34Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/accor-enxtpa-ac-completes-975-021734502.html"
       }
     ],
     "CHH": [
