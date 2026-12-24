@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T02:49:38.577217+00:00",
+  "actualizado": "2026-12-24T02:54:02.530359+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -16,6 +16,12 @@
     "FIHO12.MX": [],
     "RLHA.MX": [],
     "MAR": [
+      {
+        "titulo": "Is Host Hotels & Resorts Stock Outperforming the S&P 500?",
+        "fuente": "Barchart",
+        "fecha": "2026-12-23T14:51:57Z",
+        "url": "https://www.barchart.com/story/news/9413191/is-host-hotels-resorts-stock-outperforming-the-s-p-500"
+      },
       {
         "titulo": "Carnival Rose 6.5% On Bookings; Fuel Is The Risk",
         "fuente": "Trefis",
@@ -39,15 +45,15 @@
         "fuente": "Hotel Dive",
         "fecha": "2026-12-21T14:40:00Z",
         "url": "https://www.hoteldive.com/news/gencom-acquires-sheraton-grand-chicago-riverwalk/886397/"
-      },
-      {
-        "titulo": "Implied Volatility Surging for Marriott International Stock Options",
-        "fuente": "Zacks",
-        "fecha": "2026-12-21T12:48:00Z",
-        "url": "https://finance.yahoo.com/markets/options/articles/implied-volatility-surging-marriott-international-124800866.html"
       }
     ],
     "HLT": [
+      {
+        "titulo": "Could Hilton Stock's Winning Streak Just Be Luck?",
+        "fuente": "Trefis",
+        "fecha": "2026-12-23T18:30:03Z",
+        "url": "https://www.trefis.com/stock/hlt/articles/638031/could-hilton-stock-s-winning-streak-just-be-luck/2026-12-23"
+      },
       {
         "titulo": "Gaming, Lodging Companies Entering 2027 With 'Generally Healthy' Fundamentals, Deutsche Bank Says",
         "fuente": "MT Newswires",
@@ -71,15 +77,15 @@
         "fuente": "Zacks",
         "fecha": "2026-12-16T14:33:00Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-gears-q4-earnings-strong-143300350.html"
-      },
-      {
-        "titulo": "Nasdaq-100 Rebalancing: What QQQ ETF Investors Should Know",
-        "fuente": "Zacks",
-        "fecha": "2026-12-15T12:00:00Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-rebalancing-qqq-etf-120000022.html"
       }
     ],
     "H": [
+      {
+        "titulo": "Is Host Hotels & Resorts Stock Outperforming the S&P 500?",
+        "fuente": "Barchart",
+        "fecha": "2026-12-23T14:51:57Z",
+        "url": "https://www.barchart.com/story/news/9413191/is-host-hotels-resorts-stock-outperforming-the-s-p-500"
+      },
       {
         "titulo": "Gaming, Lodging Companies Entering 2027 With 'Generally Healthy' Fundamentals, Deutsche Bank Says",
         "fuente": "MT Newswires",
@@ -103,15 +109,15 @@
         "fuente": "Zacks",
         "fecha": "2026-12-18T13:35:00Z",
         "url": "https://finance.yahoo.com/real-estate/articles/3-hotel-stocks-watch-business-133500041.html"
-      },
-      {
-        "titulo": "Hyatt (H) Stock Could Be A Bargain At Today’s Price",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-12-18T06:13:35Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/hyatt-h-stock-could-bargain-061335727.html"
       }
     ],
     "IHG": [
+      {
+        "titulo": "IHG to acquire luxury homestay platform Plum Guide",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-23T14:17:16Z",
+        "url": "https://www.hotelmanagement-network.com/news/ihg-to-acquire-luxury-homestay-platform-plum-guide/"
+      },
       {
         "titulo": "Fund Exits InterContinental Hotels Group (IHG) Following Share Re-Rating",
         "fuente": "Insider Monkey",
@@ -135,12 +141,6 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-10T16:08:21Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-hotels-group-lse-ihg-160821215.html"
-      },
-      {
-        "titulo": "InterContinental Hotels Group (LSE:IHG) Stock Looks Pricey Following Its 241% Five Year Run",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-12-10T15:13:50Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-hotels-group-lse-ihg-151350716.html"
       }
     ],
     "AC.PA": [
