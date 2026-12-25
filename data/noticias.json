@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T02:54:02.530359+00:00",
+  "actualizado": "2026-12-25T02:44:27.946721+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -113,6 +113,12 @@
     ],
     "IHG": [
       {
+        "titulo": "IHG to rebrand two Madinah hotels under voco and Garner brands",
+        "fuente": "Hotel Management Network",
+        "fecha": "2026-12-24T05:46:56Z",
+        "url": "https://www.hotelmanagement-network.com/news/ihg-to-rebrand-two-madinah-hotels-under-voco-and-garner-brands/"
+      },
+      {
         "titulo": "IHG to acquire luxury homestay platform Plum Guide",
         "fuente": "Hotel Management Network",
         "fecha": "2026-12-23T14:17:16Z",
@@ -135,12 +141,6 @@
         "fuente": "Hotel Management Network",
         "fecha": "2026-12-14T09:37:04Z",
         "url": "https://www.hotelmanagement-network.com/news/atwell-expands-greater-china-presence-with-hangzhou-opening/"
-      },
-      {
-        "titulo": "InterContinental Hotels Group (LSE:IHG) Looks 7% Overvalued As Board Change Raises Fresh Questions",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-12-10T16:08:21Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-hotels-group-lse-ihg-160821215.html"
       }
     ],
     "AC.PA": [
