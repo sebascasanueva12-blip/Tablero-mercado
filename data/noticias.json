@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T02:44:27.946721+00:00",
+  "actualizado": "2026-12-26T02:34:23.993599+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -49,6 +49,12 @@
     ],
     "HLT": [
       {
+        "titulo": "Nasdaq Stock Is Outperforming Its Namesake Index—and Its Dividend Keeps Growing",
+        "fuente": "MarketBeat",
+        "fecha": "2026-12-25T14:30:00Z",
+        "url": "https://www.marketbeat.com/articles/nasdaq-stock-is-outperforming-its-namesake-indexand-its-dividend-keeps-growing/?utm_source=yahoofinance&utm_medium=yahoofinance"
+      },
+      {
         "titulo": "Could Hilton Stock's Winning Streak Just Be Luck?",
         "fuente": "Trefis",
         "fecha": "2026-12-23T18:30:03Z",
@@ -71,12 +77,6 @@
         "fuente": "24/7 Wall St.",
         "fecha": "2026-12-16T20:33:35Z",
         "url": "https://247wallst.com/investing/etf/2026/12/16/qqq-holders-start-owning-anthropic-on-dec-21-after-the-stock-already-ran-62-2-above-its-83-ipo-price/"
-      },
-      {
-        "titulo": "Carnival Gears Up for Q4 Earnings: Strong Bookings vs. Cost Pressures",
-        "fuente": "Zacks",
-        "fecha": "2026-12-16T14:33:00Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-gears-q4-earnings-strong-143300350.html"
       }
     ],
     "H": [

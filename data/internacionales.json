@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T02:44:27.946721+00:00",
+  "actualizado": "2026-12-26T02:34:23.993599+00:00",
   "emisoras": [
     {
       "ticker": "MAR",
@@ -38,7 +38,7 @@
       "variacion_pct": 0.3406,
       "volumen": 54200.0,
       "volumen_relativo_30d": 0.316,
-      "cap_mercado": 25138933298.4033,
+      "cap_mercado": 25134387991.5154,
       "trimestre": null
     },
     {
@@ -59,11 +59,11 @@
     {
       "ticker": "AC.PA",
       "fecha": "2026-12-24",
-      "precio": null,
-      "variacion_pct": null,
+      "precio": 50.48,
+      "variacion_pct": 1.3451,
       "volumen": 314239.0,
       "volumen_relativo_30d": 0.4102,
-      "cap_mercado": 11436132843.04,
+      "cap_mercado": 11436132739.3346,
       "trimestre": null
     },
     {

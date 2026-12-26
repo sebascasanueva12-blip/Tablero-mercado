@@ -9,7 +9,7 @@
   },
   {
     "ticker": "HCITY.MX",
-    "precio": 5.88,
+    "precio": 5.91,
     "min_52s": 5.35,
     "max_52s": 6.5,
     "mediana_52s": 6.0,
@@ -60,7 +60,7 @@
     "precio": 403.45,
     "min_52s": 307.8764,
     "max_52s": 432.09,
-    "mediana_52s": 357.5101,
+    "mediana_52s": 357.51,
     "fecha": "2026-12-24"
   },
   {
@@ -89,10 +89,10 @@
   },
   {
     "ticker": "AC.PA",
-    "precio": null,
+    "precio": 50.48,
     "min_52s": 38.3661,
     "max_52s": 52.76,
-    "mediana_52s": 46.15,
+    "mediana_52s": 46.1578,
     "fecha": "2026-12-24"
   },
   {
@@ -105,10 +105,10 @@
   },
   {
     "ticker": "EURUSD=X",
-    "precio": 1.0703,
+    "precio": 1.0675,
     "min_52s": 1.0672,
     "max_52s": 1.2018,
-    "mediana_52s": 1.1547,
-    "fecha": "2026-12-25"
+    "mediana_52s": 1.1549,
+    "fecha": "2026-12-24"
   }
 ]
