@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T02:34:23.993599+00:00",
+  "actualizado": "2026-12-29T04:22:37.939910+00:00",
   "emisoras": [
     {
       "ticker": "RLHA.MX",
@@ -18,12 +18,12 @@
     },
     {
       "ticker": "FIHO12.MX",
-      "fecha": "2026-12-24",
-      "precio": 7.9,
-      "variacion_pct": 0.5089,
-      "volumen": 6306.0,
-      "volumen_relativo_30d": 0.1086,
-      "cap_mercado": 6234635005.7634,
+      "fecha": "2026-12-28",
+      "precio": 8.09,
+      "variacion_pct": 2.4051,
+      "volumen": 21373.0,
+      "volumen_relativo_30d": 0.3698,
+      "cap_mercado": 6384581966.9715,
       "trimestre": {
         "periodo": "2025-06-30",
         "ingresos": 1370088000.0,
@@ -38,7 +38,7 @@
       "variacion_pct": -0.9823,
       "volumen": 16832.0,
       "volumen_relativo_30d": 1.4679,
-      "cap_mercado": 3592415139.2896,
+      "cap_mercado": 3592415166.48,
       "trimestre": {
         "periodo": "2026-09-30",
         "ingresos": 703632000.0,
@@ -48,12 +48,12 @@
     },
     {
       "ticker": "FINN13.MX",
-      "fecha": "2026-12-24",
-      "precio": 4.73,
-      "variacion_pct": -0.211,
-      "volumen": 6006.0,
-      "volumen_relativo_30d": 0.0192,
-      "cap_mercado": 3430715287.4242,
+      "fecha": "2026-12-28",
+      "precio": 4.76,
+      "variacion_pct": 0.6343,
+      "volumen": 8964.0,
+      "volumen_relativo_30d": 0.0288,
+      "cap_mercado": 3452474733.0902,
       "trimestre": {
         "periodo": "2026-09-30",
         "ingresos": 674333000.0,
@@ -63,12 +63,12 @@
     },
     {
       "ticker": "HCITY.MX",
-      "fecha": "2026-12-24",
-      "precio": 5.91,
-      "variacion_pct": 3.6842,
-      "volumen": 3051.0,
-      "volumen_relativo_30d": 0.0271,
-      "cap_mercado": 2436854055.5039,
+      "fecha": "2026-12-28",
+      "precio": 5.75,
+      "variacion_pct": -2.7073,
+      "volumen": 1851.0,
+      "volumen_relativo_30d": 0.017,
+      "cap_mercado": 2370881756.5,
       "trimestre": null
     },
     {
@@ -78,7 +78,7 @@
       "variacion_pct": 0.0,
       "volumen": 0.0,
       "volumen_relativo_30d": null,
-      "cap_mercado": 1196716774.7081,
+      "cap_mercado": 1196716824.6,
       "trimestre": {
         "periodo": "2026-06-30",
         "ingresos": 720923000.0,

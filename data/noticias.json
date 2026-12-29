@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T02:34:23.993599+00:00",
+  "actualizado": "2026-12-29T04:22:37.939910+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -17,6 +17,18 @@
     "RLHA.MX": [],
     "MAR": [
       {
+        "titulo": "Major hotel chain patches trick that avid travelers used for cheaper rates",
+        "fuente": "TheStreet",
+        "fecha": "2026-12-29T00:28:30Z",
+        "url": "https://www.thestreet.com/travel/major-hotel-chain-patches-trick-that-avid-travelers-used-for-cheaper-rates"
+      },
+      {
+        "titulo": "Marriott Has Grown Its Dividend Nearly 83% Since 2022 but Hilton Is Taking a Different Approach",
+        "fuente": "24/7 Wall St.",
+        "fecha": "2026-12-28T20:47:44Z",
+        "url": "https://247wallst.com/investing/2026/12/28/marriott-has-grown-its-dividend-nearly-83-since-2022-but-hilton-is-taking-a-different-approach/"
+      },
+      {
         "titulo": "Is Host Hotels & Resorts Stock Outperforming the S&P 500?",
         "fuente": "Barchart",
         "fecha": "2026-12-23T14:51:57Z",
@@ -33,21 +45,15 @@
         "fuente": "Simply Wall St.",
         "fecha": "2026-12-21T15:08:26Z",
         "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-international-mar-signaling-cartagena-150826136.html"
-      },
-      {
-        "titulo": "Marriott and Hoteles Estelar agree on Cartagena hotel conversion",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-12-21T14:42:55Z",
-        "url": "https://www.hotelmanagement-network.com/news/marriott-and-hoteles-estelar-agree-on-cartagena-hotel-conversion/"
-      },
-      {
-        "titulo": "Gencom acquires Sheraton Grand Chicago Riverwalk",
-        "fuente": "Hotel Dive",
-        "fecha": "2026-12-21T14:40:00Z",
-        "url": "https://www.hoteldive.com/news/gencom-acquires-sheraton-grand-chicago-riverwalk/886397/"
       }
     ],
     "HLT": [
+      {
+        "titulo": "Marriott Has Grown Its Dividend Nearly 83% Since 2022 but Hilton Is Taking a Different Approach",
+        "fuente": "24/7 Wall St.",
+        "fecha": "2026-12-28T20:47:44Z",
+        "url": "https://247wallst.com/investing/2026/12/28/marriott-has-grown-its-dividend-nearly-83-since-2022-but-hilton-is-taking-a-different-approach/"
+      },
       {
         "titulo": "Nasdaq Stock Is Outperforming Its Namesake Index—and Its Dividend Keeps Growing",
         "fuente": "MarketBeat",
@@ -71,12 +77,6 @@
         "fuente": "Stocktwits",
         "fecha": "2026-12-21T22:22:42Z",
         "url": "https://stocktwits.com/news-articles/markets/equity/gm-rallies-on-nasdaq-100-inclusion-for-best-day-since-january-as-ant-stock-slides/cNdQVxRRaEk"
-      },
-      {
-        "titulo": "QQQ Holders Start Owning Anthropic on Dec. 21, After the Stock Already Ran 62.2% Above Its $83 IPO Price",
-        "fuente": "24/7 Wall St.",
-        "fecha": "2026-12-16T20:33:35Z",
-        "url": "https://247wallst.com/investing/etf/2026/12/16/qqq-holders-start-owning-anthropic-on-dec-21-after-the-stock-already-ran-62-2-above-its-83-ipo-price/"
       }
     ],
     "H": [
@@ -113,6 +113,12 @@
     ],
     "IHG": [
       {
+        "titulo": "UBS Names Top 5 European Hotel Stocks With Room to Grow in 2027",
+        "fuente": "Investing.com",
+        "fecha": "2026-12-28T13:47:11Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-names-top-5-european-134711311.html"
+      },
+      {
         "titulo": "IHG to rebrand two Madinah hotels under voco and Garner brands",
         "fuente": "Hotel Management Network",
         "fecha": "2026-12-24T05:46:56Z",
@@ -135,15 +141,15 @@
         "fuente": "Hotel Management Network",
         "fecha": "2026-12-17T09:23:33Z",
         "url": "https://www.hotelmanagement-network.com/news/ihg-expands-france-portfolio-with-six-new-hotel-signings/"
-      },
-      {
-        "titulo": "Atwell expands Greater China presence with Hangzhou opening",
-        "fuente": "Hotel Management Network",
-        "fecha": "2026-12-14T09:37:04Z",
-        "url": "https://www.hotelmanagement-network.com/news/atwell-expands-greater-china-presence-with-hangzhou-opening/"
       }
     ],
     "AC.PA": [
+      {
+        "titulo": "UBS Names Top 5 European Hotel Stocks With Room to Grow in 2027",
+        "fuente": "Investing.com",
+        "fecha": "2026-12-28T13:47:11Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-names-top-5-european-134711311.html"
+      },
       {
         "titulo": "Accor signs deal for first TRIBE hotel in India",
         "fuente": "Hotel Management Network",
@@ -167,12 +173,6 @@
         "fuente": "Hotel Management Network",
         "fecha": "2026-12-15T08:54:56Z",
         "url": "https://www.hotelmanagement-network.com/news/accor-emplifi-platform/"
-      },
-      {
-        "titulo": "Accor (ENXTPA:AC) Stock May Be 39% Undervalued After Buyback Launch",
-        "fuente": "Simply Wall St.",
-        "fecha": "2026-12-11T07:12:27Z",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/accor-enxtpa-ac-stock-may-071227865.html"
       }
     ],
     "CHH": [
