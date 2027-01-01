@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T02:58:14.058989+00:00",
+  "actualizado": "2027-01-01T03:06:10.203740+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -16,6 +16,12 @@
     "FIHO12.MX": [],
     "RLHA.MX": [],
     "MAR": [
+      {
+        "titulo": "Marriott Vacations Worldwide (VAC) Stock Looks Reasonable After Its 128% Run",
+        "fuente": "Simply Wall St.",
+        "fecha": "2026-12-31T14:08:49Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-vacations-worldwide-vac-stock-140849264.html"
+      },
       {
         "titulo": "Zacks Industry Outlook Highlights Expedia, Travel + Leisure and Marriott Vacations",
         "fuente": "Zacks",
@@ -39,12 +45,6 @@
         "fuente": "24/7 Wall St.",
         "fecha": "2026-12-28T20:47:44Z",
         "url": "https://247wallst.com/investing/2026/12/28/marriott-has-grown-its-dividend-nearly-83-since-2022-but-hilton-is-taking-a-different-approach/"
-      },
-      {
-        "titulo": "Is Host Hotels & Resorts Stock Outperforming the S&P 500?",
-        "fuente": "Barchart",
-        "fecha": "2026-12-23T14:51:57Z",
-        "url": "https://www.barchart.com/story/news/9413191/is-host-hotels-resorts-stock-outperforming-the-s-p-500"
       }
     ],
     "HLT": [

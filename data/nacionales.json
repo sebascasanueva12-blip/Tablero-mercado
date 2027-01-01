@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-31T02:58:14.058989+00:00",
+  "actualizado": "2027-01-01T03:06:10.203740+00:00",
   "emisoras": [
     {
       "ticker": "RLHA.MX",
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "precio": 15.0,
       "variacion_pct": 0.0,
       "volumen": 0.0,
@@ -18,12 +18,12 @@
     },
     {
       "ticker": "FIHO12.MX",
-      "fecha": "2026-12-30",
-      "precio": 8.09,
-      "variacion_pct": 0.1238,
-      "volumen": 16404.0,
-      "volumen_relativo_30d": 0.2901,
-      "cap_mercado": 6384581966.9715,
+      "fecha": "2026-12-31",
+      "precio": 7.97,
+      "variacion_pct": -1.4833,
+      "volumen": 6432.0,
+      "volumen_relativo_30d": 0.1147,
+      "cap_mercado": 6289878365.5704,
       "trimestre": {
         "periodo": "2025-06-30",
         "ingresos": 1370088000.0,
@@ -32,28 +32,13 @@
       }
     },
     {
-      "ticker": "HOTEL.MX",
-      "fecha": "2026-12-30",
-      "precio": 5.05,
-      "variacion_pct": 0.0,
-      "volumen": 33805.0,
-      "volumen_relativo_30d": 2.8659,
-      "cap_mercado": 3599543110.3021,
-      "trimestre": {
-        "periodo": "2026-09-30",
-        "ingresos": 703632000.0,
-        "ebitda": null,
-        "utilidad_neta": null
-      }
-    },
-    {
       "ticker": "FINN13.MX",
-      "fecha": "2026-12-30",
-      "precio": 4.88,
-      "variacion_pct": 1.6667,
-      "volumen": 133244.0,
-      "volumen_relativo_30d": 0.4214,
-      "cap_mercado": 3539511824.0451,
+      "fecha": "2026-12-31",
+      "precio": 4.99,
+      "variacion_pct": 2.2541,
+      "volumen": 239747.0,
+      "volumen_relativo_30d": 0.7409,
+      "cap_mercado": 3619295651.1598,
       "trimestre": {
         "periodo": "2026-09-30",
         "ingresos": 674333000.0,
@@ -62,13 +47,28 @@
       }
     },
     {
+      "ticker": "HOTEL.MX",
+      "fecha": "2026-12-31",
+      "precio": 5.06,
+      "variacion_pct": -0.7843,
+      "volumen": 60862.0,
+      "volumen_relativo_30d": 4.4384,
+      "cap_mercado": 3606670741.4344,
+      "trimestre": {
+        "periodo": "2026-09-30",
+        "ingresos": 703632000.0,
+        "ebitda": null,
+        "utilidad_neta": null
+      }
+    },
+    {
       "ticker": "HCITY.MX",
-      "fecha": "2026-12-30",
-      "precio": 5.46,
-      "variacion_pct": -0.7273,
-      "volumen": 7802.0,
-      "volumen_relativo_30d": 0.0682,
-      "cap_mercado": 2251306866.249,
+      "fecha": "2026-12-31",
+      "precio": 5.47,
+      "variacion_pct": -0.3643,
+      "volumen": 3019.0,
+      "volumen_relativo_30d": 0.029,
+      "cap_mercado": 2255430036.6303,
       "trimestre": null
     },
     {
@@ -76,9 +76,9 @@
       "fecha": "2026-12-30",
       "precio": 18.3,
       "variacion_pct": 0.0,
-      "volumen": 225.0,
-      "volumen_relativo_30d": 0.8366,
-      "cap_mercado": 1196716774.7081,
+      "volumen": 221.0,
+      "volumen_relativo_30d": 0.8222,
+      "cap_mercado": 1196716824.6,
       "trimestre": {
         "periodo": "2026-06-30",
         "ingresos": 720923000.0,
@@ -91,8 +91,8 @@
       "fecha": "2026-12-30",
       "precio": 30.15,
       "variacion_pct": 3.2534,
-      "volumen": 255.0,
-      "volumen_relativo_30d": 6.4557,
+      "volumen": 221.0,
+      "volumen_relativo_30d": 5.7602,
       "cap_mercado": null,
       "trimestre": {
         "periodo": "2026-09-30",
