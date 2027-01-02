@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T03:06:10.203740+00:00",
+  "actualizado": "2027-01-02T02:52:06.305761+00:00",
   "emisoras": [
     {
       "ticker": "MAR",
@@ -59,11 +59,11 @@
     {
       "ticker": "AC.PA",
       "fecha": "2026-12-31",
-      "precio": null,
-      "variacion_pct": null,
+      "precio": 49.59,
+      "variacion_pct": -1.1758,
       "volumen": 351131.0,
       "volumen_relativo_30d": 0.5222,
-      "cap_mercado": 11234505302.82,
+      "cap_mercado": 11234505337.3885,
       "trimestre": null
     },
     {

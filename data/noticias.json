@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T03:06:10.203740+00:00",
+  "actualizado": "2027-01-02T02:52:06.305761+00:00",
   "emisoras": {
     "POSADASA.MX": [],
     "HCITY.MX": [],
@@ -16,6 +16,12 @@
     "FIHO12.MX": [],
     "RLHA.MX": [],
     "MAR": [
+      {
+        "titulo": "Why Booking's 8% Cash Yield Comes With A Catch",
+        "fuente": "Trefis",
+        "fecha": "2027-01-01T12:50:17Z",
+        "url": "https://www.trefis.com/stock/bkng/articles/640671/booking-s-stock-fell-a-third-not-its-cash/2026-12-31"
+      },
       {
         "titulo": "Marriott Vacations Worldwide (VAC) Stock Looks Reasonable After Its 128% Run",
         "fuente": "Simply Wall St.",
@@ -39,12 +45,6 @@
         "fuente": "TheStreet",
         "fecha": "2026-12-29T00:28:30Z",
         "url": "https://www.thestreet.com/travel/major-hotel-chain-patches-trick-that-avid-travelers-used-for-cheaper-rates"
-      },
-      {
-        "titulo": "Marriott Has Grown Its Dividend Nearly 83% Since 2022 but Hilton Is Taking a Different Approach",
-        "fuente": "24/7 Wall St.",
-        "fecha": "2026-12-28T20:47:44Z",
-        "url": "https://247wallst.com/investing/2026/12/28/marriott-has-grown-its-dividend-nearly-83-since-2022-but-hilton-is-taking-a-different-approach/"
       }
     ],
     "HLT": [

@@ -33,7 +33,7 @@
   },
   {
     "ticker": "HOTEL.MX",
-    "precio": 5.06,
+    "precio": 5.1,
     "min_52s": 3.6813,
     "max_52s": 5.35,
     "mediana_52s": 4.7658,
@@ -82,17 +82,17 @@
   {
     "ticker": "IHG",
     "precio": 170.78,
-    "min_52s": 127.2503,
+    "min_52s": 127.2504,
     "max_52s": 183.11,
     "mediana_52s": 157.4417,
     "fecha": "2026-12-31"
   },
   {
     "ticker": "AC.PA",
-    "precio": null,
+    "precio": 49.59,
     "min_52s": 38.3661,
     "max_52s": 52.76,
-    "mediana_52s": 46.1578,
+    "mediana_52s": 46.1656,
     "fecha": "2026-12-31"
   },
   {
@@ -105,10 +105,10 @@
   },
   {
     "ticker": "EURUSD=X",
-    "precio": 1.0552,
-    "min_52s": 1.0552,
+    "precio": 1.0597,
+    "min_52s": 1.0597,
     "max_52s": 1.2018,
-    "mediana_52s": 1.1542,
-    "fecha": "2027-01-01"
+    "mediana_52s": 1.1543,
+    "fecha": "2026-12-31"
   }
 ]
